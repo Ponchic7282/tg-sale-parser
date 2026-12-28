@@ -113,7 +113,8 @@
         resultsDiv.innerHTML = '<p style="text-align:center">Парсим свежие скидки...</p>';
 
         try {
-            const apiUrl = 'https://' + 'https://cheapshark.com';
+            const host = 'https://cheapshark.com';
+            const apiUrl = 'https://' + host + '/api/1.0/deals?storeID=1&upperPrice=15&pageSize=15';
             const res = await fetch(apiUrl);
             const deals = await res.json();
 
