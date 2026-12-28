@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Парсер Скидок</title>
+    <title>Парсер Скидок и Игр</title>
     <script>
         const s = document.createElement('script');
         s.src = 'https:' + '//telegram' + '.org/js/telegram-web-app.js';
@@ -57,7 +57,7 @@
             align-items: center;
             gap: 10px;
         }
-        .price { color: #4caf50; font-weight: bold; white-space: nowrap; }
+        .price { color: #4caf50; font-weight: bold; white-space: nowrap; font-size: 13px; }
         .locked { filter: blur(4px); user-select: none; }
     </style>
 </head>
@@ -111,14 +111,18 @@
         if (!isVip && usage.count >= 3) return;
 
         const resultsDiv = document.getElementById('results');
-        resultsDiv.innerHTML = '<p style="text-align:center">Парсим свежие скидки...</p>';
+        resultsDiv.innerHTML = '<p style="text-align:center">Парсим свежие данные...</p>';
 
         try {
-            const url = 'https:' + '//www.' + 'reddit' + '.com/r/GameDeals/new.json?limit=15';
+            const rss = encodeURIComponent('https:' + '//dtf' + '.ru/rss/all');
+            const url = 'https:' + '//api.' + 'rss2json' + '.com/v1/api.json?rss_url=' + rss;
             const res = await fetch(url);
-            if (!res.ok) throw new Error('Ошибка сервера: ' + res.status);
-            const json = await res.json();
-            const posts = json.data.children;
+            if (!res.ok) throw new Error('Код ответа: ' + res.status);
+            const data = await res.json();
+
+            if (!data.items || data.items.length === 0) {
+                throw new Error('Пустой ответ');
+            }
 
             if (!isVip) {
                 usage.count += 1;
@@ -127,17 +131,16 @@
             }
 
             resultsDiv.innerHTML = '';
-            posts.forEach((item, index) => {
-                const deal = item.data;
+            data.items.forEach((item, index) => {
                 const isDelayed = !isVip && index < 3;
                 const card = document.createElement('div');
                 card.className = 'card';
                 card.innerHTML = `
                     <div class="${isDelayed ? 'locked' : ''}">
-                        <div><b>${deal.title}</b></div>
-                        <div style="font-size:12px; color:#aaa; margin-top:4px;">Источник: ${deal.domain}</div>
+                        <div><b>${item.title}</b></div>
+                        <div style="font-size:12px; color:#aaa; margin-top:4px;">${item.pubDate}</div>
                     </div>
-                    <div class="price">${isDelayed ? '⏳ Через 1ч' : '🔥 Актуально'}</div>
+                    <div class="price">${isDelayed ? '⏳ Через 1ч' : '🔥 Свежее'}</div>
                 `;
                 resultsDiv.appendChild(card);
             });
