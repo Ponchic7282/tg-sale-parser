@@ -113,9 +113,8 @@
         resultsDiv.innerHTML = '<p style="text-align:center">Парсим свежие скидки...</p>';
 
         try {
-            const host = 'https://cheapshark.com';
-            const apiUrl = 'https://' + host + '/api/1.0/deals?storeID=1&upperPrice=15&pageSize=15';
-            const res = await fetch(apiUrl);
+            const target = encodeURIComponent('https://cheapshark.com');
+            const res = await fetch('https://allorigins.win' + target);
             const deals = await res.json();
 
             resultsDiv.innerHTML = '';
@@ -136,7 +135,7 @@
                 resultsDiv.appendChild(card);
             });
         } catch (e) {
-            resultsDiv.innerHTML = '<p style="text-align:center">Ошибка загрузки данных. Попробуйте позже.</p>';
+            resultsDiv.innerHTML = '<p style="text-align:center; color:#ff6b6b;">Ошибка: ' + e.message + '</p>';
         }
     }
 
