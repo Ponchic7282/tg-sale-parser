@@ -6,7 +6,7 @@
     <title>Парсер Скидок</title>
     <script>
         const s = document.createElement('script');
-        s.src = 'https:/' + '/telegram.org/js/telegram-web-app.js';
+        s.src = 'https:' + '//telegram' + '.org/js/telegram-web-app.js';
         document.head.appendChild(s);
     </script>
     <style>
@@ -114,7 +114,8 @@
         resultsDiv.innerHTML = '<p style="text-align:center">Парсим свежие скидки...</p>';
 
         try {
-            const url = ['https:/', 'https://cheapshark.com', 'api', '1.0', 'deals?storeID=1&upperPrice=15&pageSize=15'].join('/');
+            const domain = 'www.' + 'cheapshark' + '.com';
+            const url = 'https:' + '//' + domain + '/api/1.0/deals?storeID=1&upperPrice=15&pageSize=15';
             const res = await fetch(url);
             if (!res.ok) throw new Error('Сервер не ответил');
             const deals = await res.json();
