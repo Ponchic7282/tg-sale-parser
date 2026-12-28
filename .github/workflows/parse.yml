@@ -1,0 +1,27 @@
+name: Auto Parser
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  parse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch Deals
+        run: |
+          D1="www"
+          D2="cheapshark"
+          D3="com"
+          curl -s "https://${D1}.${D2}.${D3}/api/1.0/deals?storeID=1&upperPrice=15&pageSize=15" -o data.json
+      - name: Save Data
+        run: |
+          git config user.name "ParserBot"
+          git config user.email "bot@github.com"
+          git add data.json
+          git commit -m "Update deals" || exit 0
+          git push
