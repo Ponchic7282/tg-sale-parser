@@ -68,8 +68,9 @@
 <div id="results"></div>
 
 <script>
-    const tg = window.Telegram.WebApp;
-    tg.expand();
+    if (window.Telegram && window.Telegram.WebApp) {
+        window.Telegram.WebApp.expand();
+    }
 
     const urlParams = new URLSearchParams(window.location.search);
     const isVip = urlParams.get('vip') === '1';
@@ -112,7 +113,8 @@
         resultsDiv.innerHTML = '<p style="text-align:center">Парсим свежие скидки...</p>';
 
         try {
-            const res = await fetch('https://cheapshark.com');
+            const apiUrl = 'https://' + 'https://cheapshark.com';
+            const res = await fetch(apiUrl);
             const deals = await res.json();
 
             resultsDiv.innerHTML = '';
@@ -133,7 +135,7 @@
                 resultsDiv.appendChild(card);
             });
         } catch (e) {
-            resultsDiv.innerHTML = '<p>Ошибка загрузки данных. Попробуйте позже.</p>';
+            resultsDiv.innerHTML = '<p style="text-align:center">Ошибка загрузки данных. Попробуйте позже.</p>';
         }
     }
 
