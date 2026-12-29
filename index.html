@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sale Parser</title>
-    <!-- Официальный скрипт Telegram Mini App -->
     <script src="https://telegram.org"></script>
     <style>
         body { font-family: sans-serif; background: #121212; color: #fff; padding: 20px; text-align: center; }
@@ -32,7 +31,6 @@
         let userDelay = 15;
         let isVip = false;
 
-        // 1. Проверяем подпись пользователя при входе
         async function checkAccess() {
             if (!tg.initData) {
                 document.body.innerHTML = "<h3>⛔ Ошибка доступа</h3><p>Откройте этот сайт только через официального бота в Telegram!</p>";
@@ -71,7 +69,6 @@
             }
         }
 
-        // 2. Запуск с учётом задержки и проверкой на сервере
         async function startParser() {
             const btn = document.getElementById("run-btn");
             const resultsDiv = document.getElementById("results");
@@ -97,7 +94,6 @@
                 return;
             }
 
-            // Выводим список скидок
             resultsDiv.innerHTML = "";
             const items = Array.isArray(data.items) ? data.items : (data.items.games || []);
             if (items.length === 0) {
@@ -108,7 +104,7 @@
                 });
             }
 
-            checkAccess(); // Обновляем счётчик попыток
+            checkAccess();
         }
 
         checkAccess();
