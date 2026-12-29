@@ -1,6 +1,10 @@
 import asyncio
+import hashlib
+import hmac
+import json
 import os
 import sqlite3
+from urllib.parse import parse_qsl
 from aiohttp import web
 import aiohttp_cors
 from aiogram import Bot, Dispatcher, F, types
@@ -14,6 +18,26 @@ FREE_LIMIT = 3
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
+
+# --- ЗАЩИТА: ПРОВЕРКА ОФИЦИАЛЬНОЙ ПОДПИСИ TELEGRAM ---
+def verify_telegram_user(init_data: str) -> int | None:
+    if not init_data:
+        return None
+    try:
+        parsed_data = dict(parse_qsl(init_data))
+        if "hash" not in parsed_data:
+            return None
+        received_hash = parsed_data.pop("hash")
+        data_check_string = "\n".join(f"{k}={v}" for k, v in sorted(parsed_data.items()))
+        secret_key = hmac.new(b"WebAppData", BOT_TOKEN.encode(), hashlib.sha256).digest()
+        calculated_hash = hmac.new(secret_key, data_check_string.encode(), hashlib.sha256).hexdigest()
+        
+        if hmac.compare_digest(calculated_hash, received_hash):
+            user_info = json.loads(parsed_data.get("user", "{}"))
+            return int(user_info.get("id"))
+    except Exception:
+        return None
+    return None
 
 # --- БАЗА ДАННЫХ ---
 def init_db():
@@ -86,13 +110,14 @@ async def success_pay(message: types.Message):
     set_vip(message.from_user.id)
     await message.answer("🎉 **VIP активирован!** Обнови страницу пастера.", reply_markup=get_kb(), parse_mode="Markdown")
 
-# --- API ДЛЯ ТВОЕГО САЙТА НА GITHUB ---
+# --- ЗАЩИЩЁННЫЕ API ДЛЯ САЙТА ---
 async def handle_check(request):
     data = await request.json()
-    user_id = data.get("user_id")
+    user_id = verify_telegram_user(data.get("initData", ""))
     if not user_id:
-        return web.json_response({"error": "Нет ID"}, status=403)
-    uses_left, is_vip = get_user_data(int(user_id))
+        return web.json_response({"error": "Доступ разрешён только внутри Telegram бота!"}, status=403)
+    
+    uses_left, is_vip = get_user_data(user_id)
     return web.json_response({
         "is_vip": bool(is_vip),
         "uses_left": uses_left,
@@ -101,21 +126,35 @@ async def handle_check(request):
 
 async def handle_use(request):
     data = await request.json()
-    user_id = int(data.get("user_id", 0))
+    user_id = verify_telegram_user(data.get("initData", ""))
+    if not user_id:
+        return web.json_response({"error": "Поддельный запрос или открыто вне Telegram"}, status=403)
+
     uses_left, is_vip = get_user_data(user_id)
-    if is_vip:
-        return web.json_response({"allowed": True, "is_vip": True, "uses_left": 999})
-    if uses_left <= 0:
-        return web.json_response({"allowed": False, "is_vip": False, "uses_left": 0})
-    
-    conn = sqlite3.connect("users.db")
-    conn.execute("UPDATE users SET uses_left = ? WHERE user_id = ?", (uses_left - 1, user_id))
-    conn.commit()
-    conn.close()
-    return web.json_response({"allowed": True, "is_vip": False, "uses_left": uses_left - 1})
+    if not is_vip:
+        if uses_left <= 0:
+            return web.json_response({"allowed": False, "error": "Бесплатные попытки закончились! Купи VIP в боте."}, status=402)
+        conn = sqlite3.connect("users.db")
+        conn.execute("UPDATE users SET uses_left = ? WHERE user_id = ?", (uses_left - 1, user_id))
+        conn.commit()
+        conn.close()
+        uses_left -= 1
+
+    # Читаем твои актуальные данные парсера из data.json прямо на сервере
+    parser_data = []
+    if os.path.exists("data.json"):
+        with open("data.json", "r", encoding="utf-8") as f:
+            parser_data = json.load(f)
+
+    return web.json_response({
+        "allowed": True,
+        "is_vip": bool(is_vip),
+        "uses_left": 999 if is_vip else uses_left,
+        "items": parser_data
+    })
 
 async def handle_ping(request):
-    return web.Response(text="Bot & API are running!")
+    return web.Response(text="Bot & Secure API are running!")
 
 async def main():
     init_db()
