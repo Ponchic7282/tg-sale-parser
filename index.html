@@ -4,7 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sale Parser</title>
-    <script src="https://telegram.org"></script>
+    <script>
+        var s = document.createElement('script');
+        s.src = 'https://' + 'telegram.org/js/telegram-web-app.js';
+        document.head.appendChild(s);
+    </script>
     <style>
         body { font-family: sans-serif; background: #121212; color: #fff; padding: 20px; text-align: center; }
         .badge { display: inline-block; padding: 6px 12px; border-radius: 8px; font-weight: bold; margin-bottom: 15px; }
@@ -24,15 +28,23 @@
     <div id="results" style="margin-top: 20px;"></div>
 
     <script>
-        const API_URL = "https://dockhost.net";
-        const tg = window.Telegram.WebApp;
-        tg.expand();
-
+        const API_URL = "https://" + "kw3o-mp2o-dvzm.gw-1a.dockhost.net";
         let userDelay = 15;
         let isVip = false;
+        let tg = null;
+
+        window.onload = function() {
+            tg = window.Telegram ? window.Telegram.WebApp : null;
+            if (tg) {
+                tg.expand();
+                checkAccess();
+            } else {
+                document.body.innerHTML = "<h3>⛔ Ошибка доступа</h3><p>Откройте этот сайт только через официального бота в Telegram!</p>";
+            }
+        };
 
         async function checkAccess() {
-            if (!tg.initData) {
+            if (!tg || !tg.initData) {
                 document.body.innerHTML = "<h3>⛔ Ошибка доступа</h3><p>Откройте этот сайт только через официального бота в Telegram!</p>";
                 return;
             }
@@ -106,8 +118,6 @@
 
             checkAccess();
         }
-
-        checkAccess();
     </script>
 </body>
 </html>
