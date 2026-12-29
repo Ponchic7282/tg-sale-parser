@@ -3,153 +3,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Парсер Скидок и Игр</title>
-    <script>
-        const s = document.createElement('script');
-        s.src = 'https:' + '//telegram' + '.org/js/telegram-web-app.js';
-        document.head.appendChild(s);
-    </script>
+    <title>Sale Parser</title>
+    <!-- Официальный скрипт Telegram Mini App -->
+    <script src="https://telegram.org"></script>
     <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background-color: var(--tg-theme-bg-color, #181818);
-            color: var(--tg-theme-text-color, #ffffff);
-            margin: 0;
-            padding: 16px;
-        }
-        .header {
-            background: var(--tg-theme-secondary-bg-color, #242424);
-            padding: 14px;
-            border-radius: 12px;
-            margin-bottom: 16px;
-            text-align: center;
-        }
-        .badge {
-            display: inline-block;
-            padding: 4px 10px;
-            border-radius: 8px;
-            font-size: 12px;
-            font-weight: bold;
-            margin-bottom: 8px;
-        }
-        .free { background: #ff9800; color: #000; }
-        .vip { background: #4caf50; color: #fff; }
-        button {
-            width: 100%;
-            padding: 14px;
-            border: none;
-            border-radius: 10px;
-            background: var(--tg-theme-button-color, #2ea6ff);
-            color: var(--tg-theme-button-text-color, #ffffff);
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-            margin-top: 8px;
-        }
-        button:disabled { opacity: 0.5; cursor: not-allowed; }
-        .card {
-            background: var(--tg-theme-secondary-bg-color, #242424);
-            padding: 12px;
-            border-radius: 10px;
-            margin-bottom: 10px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 10px;
-        }
-        .price { color: #4caf50; font-weight: bold; white-space: nowrap; font-size: 13px; }
-        .locked { filter: blur(4px); user-select: none; }
+        body { font-family: sans-serif; background: #121212; color: #fff; padding: 20px; text-align: center; }
+        .badge { display: inline-block; padding: 6px 12px; border-radius: 8px; font-weight: bold; margin-bottom: 15px; }
+        .free { background: #333; color: #ffaa00; }
+        .vip { background: #2b1d42; color: #c084fc; border: 1px solid #c084fc; }
+        button { background: #2563eb; color: white; border: none; padding: 14px 24px; font-size: 16px; border-radius: 10px; cursor: pointer; width: 100%; max-width: 320px; }
+        button:disabled { background: #444; cursor: not-allowed; }
+        .card { background: #1e1e1e; padding: 12px; margin: 10px auto; border-radius: 8px; max-width: 400px; text-align: left; }
     </style>
 </head>
 <body>
+    <h2>🔥 Sale Parser</h2>
+    <div id="status-badge" class="badge free">Проверка доступа...</div>
+    <p id="info-text">Загрузка профиля...</p>
+    
+    <button id="run-btn" onclick="startParser()" disabled>Запустить парсер</button>
+    <div id="results" style="margin-top: 20px;"></div>
 
-<div class="header">
-    <div id="statusBadge" class="badge free">БЕСПЛАТНЫЙ ТАРИФ</div>
-    <div id="limitText">Загрузка профиля...</div>
-    <button id="parseBtn" onclick="startParse()">🔍 Запустить парсер</button>
-</div>
+    <script>
+        const API_URL = "https://dockhost.net";
+        const tg = window.Telegram.WebApp;
+        tg.expand();
 
-<div id="results"></div>
+        let userDelay = 15;
+        let isVip = false;
 
-<script>
-    setTimeout(() => {
-        if (window.Telegram && window.Telegram.WebApp) {
-            window.Telegram.WebApp.expand();
-        }
-    }, 300);
+        // 1. Проверяем подпись пользователя при входе
+        async function checkAccess() {
+            if (!tg.initData) {
+                document.body.innerHTML = "<h3>⛔ Ошибка доступа</h3><p>Откройте этот сайт только через официального бота в Telegram!</p>";
+                return;
+            }
+            try {
+                const res = await fetch(`${API_URL}/api/check_user`, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ initData: tg.initData })
+                });
+                const data = await res.json();
+                if (!res.ok) throw new Error(data.error);
 
-    const urlParams = new URLSearchParams(window.location.search);
-    const isVip = urlParams.get('vip') === '1';
+                isVip = data.is_vip;
+                userDelay = data.delay;
 
-    const today = new Date().toDateString();
-    let usage = JSON.parse(localStorage.getItem('parser_usage_v2') || '{"date":"","count":0}');
-    if (usage.date !== today) {
-        usage = { date: today, count: 0 };
-        localStorage.setItem('parser_usage_v2', JSON.stringify(usage));
-    }
+                const badge = document.getElementById("status-badge");
+                const info = document.getElementById("info-text");
+                const btn = document.getElementById("run-btn");
 
-    function updateUI() {
-        const badge = document.getElementById('statusBadge');
-        const limitText = document.getElementById('limitText');
-        const btn = document.getElementById('parseBtn');
-
-        if (isVip) {
-            badge.className = 'badge vip';
-            badge.innerText = '⭐️ VIP БЕЗЛИМИТ';
-            limitText.innerText = 'Задержка 0 сек • Безлимитные проверки';
-        } else {
-            const left = Math.max(0, 3 - usage.count);
-            limitText.innerText = `Осталось проверок сегодня: ${left} из 3 (Задержка: 1 час)`;
-            if (left === 0) {
-                btn.disabled = true;
-                btn.innerText = 'Лимит исчерпан (Купите VIP за 15 Stars)';
+                if (isVip) {
+                    badge.className = "badge vip";
+                    badge.innerText = "💎 VIP-ТАРИФ АКТИВЕН";
+                    info.innerText = "Безлимитные запуски без задержек!";
+                    btn.disabled = false;
+                } else {
+                    badge.className = "badge free";
+                    badge.innerText = "🆓 БЕСПЛАТНЫЙ ТАРИФ";
+                    info.innerText = `Осталось попыток: ${data.uses_left} (Задержка: ${userDelay} сек)`;
+                    btn.disabled = data.uses_left <= 0;
+                    if (data.uses_left <= 0) info.innerText = "❌ Попытки закончились! Купи VIP за 15 ⭐ в боте.";
+                }
+            } catch (err) {
+                document.getElementById("info-text").innerText = "Ошибка связи с сервером: " + err.message;
             }
         }
-    }
 
-    async function startParse() {
-        if (!isVip && usage.count >= 3) return;
+        // 2. Запуск с учётом задержки и проверкой на сервере
+        async function startParser() {
+            const btn = document.getElementById("run-btn");
+            const resultsDiv = document.getElementById("results");
+            btn.disabled = true;
 
-        const resultsDiv = document.getElementById('results');
-        resultsDiv.innerHTML = '<p style="text-align:center">Парсим свежие данные...</p>';
+            if (!isVip && userDelay > 0) {
+                for (let i = userDelay; i > 0; i--) {
+                    resultsDiv.innerHTML = `<p>⏳ Бесплатный режим: ждём ${i} сек... (Купи VIP за 15 ⭐ в боте, чтобы убрать ожидание)</p>`;
+                    await new Promise(r => setTimeout(r, 1000));
+                }
+            }
 
-        try {
-            const rss = encodeURIComponent('https:' + '//dtf' + '.ru/rss/all');
-            const url = 'https:' + '//api.' + 'rss2json' + '.com/v1/api.json?rss_url=' + rss;
-            const res = await fetch(url);
-            if (!res.ok) throw new Error('Код ответа: ' + res.status);
+            resultsDiv.innerHTML = "<p>🔄 Загружаем свежие данные с сервера...</p>";
+            const res = await fetch(`${API_URL}/api/use_attempt`, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ initData: tg.initData })
+            });
             const data = await res.json();
 
-            if (!data.items || data.items.length === 0) {
-                throw new Error('Пустой ответ');
+            if (!data.allowed) {
+                resultsDiv.innerHTML = `<p style="color: #ff5555;">${data.error}</p>`;
+                return;
             }
 
-            if (!isVip) {
-                usage.count += 1;
-                localStorage.setItem('parser_usage_v2', JSON.stringify(usage));
-                updateUI();
+            // Выводим список скидок
+            resultsDiv.innerHTML = "";
+            const items = Array.isArray(data.items) ? data.items : (data.items.games || []);
+            if (items.length === 0) {
+                resultsDiv.innerHTML = "<p>✅ Сервер ответил! Список скидок пока пуст или обновляется.</p>";
+            } else {
+                items.forEach(item => {
+                    resultsDiv.innerHTML += `<div class="card"><b>${item.title || item.name || "Предмет"}</b><br>Цена: ${item.price || item.discount || "—"}</div>`;
+                });
             }
 
-            resultsDiv.innerHTML = '';
-            data.items.forEach((item, index) => {
-                const isDelayed = !isVip && index < 3;
-                const card = document.createElement('div');
-                card.className = 'card';
-                card.innerHTML = `
-                    <div class="${isDelayed ? 'locked' : ''}">
-                        <div><b>${item.title}</b></div>
-                        <div style="font-size:12px; color:#aaa; margin-top:4px;">${item.pubDate}</div>
-                    </div>
-                    <div class="price">${isDelayed ? '⏳ Через 1ч' : '🔥 Свежее'}</div>
-                `;
-                resultsDiv.appendChild(card);
-            });
-        } catch (e) {
-            resultsDiv.innerHTML = '<p style="text-align:center; color:#ff6b6b;">Ошибка: ' + e.message + '</p>';
+            checkAccess(); // Обновляем счётчик попыток
         }
-    }
 
-    updateUI();
-</script>
+        checkAccess();
+    </script>
 </body>
 </html>
