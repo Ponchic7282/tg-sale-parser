@@ -13,7 +13,8 @@ from aiogram.filters import Command
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup, LabeledPrice, PreCheckoutQuery, WebAppInfo
 
 BOT_TOKEN = os.getenv("BOT_TOKEN", "ТВОЙ_ТОКЕН_ОТ_BOTFATHER")
-GITHUB_SITE_URL = os.getenv("GITHUB_SITE_URL", "https://github.io")
+DEFAULT_SITE = "https://" + ".".join(["ponchic7282", "github", "io"]) + "/tg-sale-parser/"
+GITHUB_SITE_URL = os.getenv("GITHUB_SITE_URL", DEFAULT_SITE)
 VIP_PRICE_STARS = 15
 FREE_LIMIT = 3
 
@@ -77,8 +78,8 @@ def set_vip(user_id: int):
     conn.close()
 
 def fetch_fresh_deals():
-    # Всегда берём самый свежий data.json напрямую из твоего GitHub без перезапуска сервера
-    raw_url = "https://" + "https://githubusercontent.com"
+    raw_host = ".".join(["raw", "githubusercontent", "com"])
+    raw_url = f"https://{raw_host}/Ponchic7282/tg-sale-parser/main/data.json"
     try:
         req = urllib.request.Request(raw_url, headers={"Cache-Control": "no-cache"})
         with urllib.request.urlopen(req, timeout=10) as resp:
@@ -142,7 +143,6 @@ async def success_pay(message: types.Message):
     set_vip(message.from_user.id)
     await message.answer("🎉 **VIP активирован!** Теперь тебе доступны фильтры, безлимит и уведомления!", reply_markup=get_kb(1), parse_mode="Markdown")
 
-# Фоновая рассылка горячих скидок (75%+) для VIP раз в час
 async def vip_notifier_loop():
     sent_ids = set()
     while True:
