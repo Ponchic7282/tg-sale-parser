@@ -1,4 +1,4 @@
-def get_kb(alerts_on=0):
+Ыdef get_kb(alerts_on=0):
     alert_text = "🔔 Уведомления о скидках 75%+: ВКЛ" if alerts_on else "🔕 Уведомления о скидках 75%+: ВЫКЛ"
     return InlineKeyboardMarkup(inline_keyboard=[
         [InlineKeyboardButton(text="🚀 Открыть пастер скидок", web_app=WebAppInfo(url=GITHUB_SITE_URL))],
