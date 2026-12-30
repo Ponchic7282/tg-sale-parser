@@ -5,9 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Steam Sale Parser</title>
     <script>
-        var s = document.createElement('script');
-        s.src = 'https://' + ['telegram', 'org'].join('.') + '/js/telegram-web-app.js';
-        document.head.appendChild(s);
+        document.write('<scr' + 'ipt src="https://' + ['telegram', 'org'].join('.') + '/js/telegram-web-app.js"></scr' + 'ipt>');
     </script>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -57,22 +55,16 @@
         const API_URL = "https://" + ["kw3o-mp2o-dvzm", "gw-1a", "dockhost", "net"].join(".");
         let userDelay = 15;
         let isVip = false;
-        let tg = null;
         let allGames = [];
         let currentFilter = 'all';
 
-        window.onload = function() {
-            tg = window.Telegram ? window.Telegram.WebApp : null;
-            if (tg) {
-                tg.expand();
-                checkAccess();
-            } else {
-                document.body.innerHTML = "<h3 style='text-align:center;margin-top:40px;'>⛔ Доступ закрыт</h3><p style='text-align:center;color:#94a3b8;'>Откройте этот сайт только через официального бота в Telegram!</p>";
-            }
-        };
+        const tg = window.Telegram ? window.Telegram.WebApp : null;
 
         async function checkAccess() {
-            if (!tg || !tg.initData) return;
+            if (!tg || !tg.initData) {
+                document.body.innerHTML = "<h3 style='text-align:center;margin-top:40px;'>⛔ Доступ закрыт</h3><p style='text-align:center;color:#94a3b8;'>Откройте этот сайт только через официального бота в Telegram!</p>";
+                return;
+            }
             try {
                 const res = await fetch(`${API_URL}/api/check_user`, {
                     method: "POST",
@@ -187,6 +179,13 @@
             document.getElementById("controls").style.display = "block";
             renderGames();
             checkAccess();
+        }
+
+        if (tg) {
+            tg.expand();
+            checkAccess();
+        } else {
+            document.getElementById("info-text").innerText = "Ошибка: откройте сайт внутри Telegram";
         }
     </script>
 </body>
