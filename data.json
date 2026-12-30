@@ -20,16 +20,6 @@
     "url": "https://store.steampowered.com/app/1326470/"
   },
   {
-    "id": 1144200,
-    "title": "Ready or Not",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
-    "old_price": "2240 ₽",
-    "price": "896 ₽",
-    "price_num": 896,
-    "discount": 60,
-    "url": "https://store.steampowered.com/app/1144200/"
-  },
-  {
     "id": 252490,
     "title": "Rust",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
@@ -40,16 +30,6 @@
     "url": "https://store.steampowered.com/app/252490/"
   },
   {
-    "id": 1245620,
-    "title": "ELDEN RING",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-    "old_price": "3599 ₽",
-    "price": "2339 ₽",
-    "price_num": 2339,
-    "discount": 35,
-    "url": "https://store.steampowered.com/app/1245620/"
-  },
-  {
     "id": 1086940,
     "title": "Baldur's Gate 3",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
@@ -58,6 +38,16 @@
     "price_num": 1299,
     "discount": 35,
     "url": "https://store.steampowered.com/app/1086940/"
+  },
+  {
+    "id": 1245620,
+    "title": "ELDEN RING",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+    "old_price": "3599 ₽",
+    "price": "2339 ₽",
+    "price_num": 2339,
+    "discount": 35,
+    "url": "https://store.steampowered.com/app/1245620/"
   },
   {
     "id": 108600,
@@ -88,6 +78,16 @@
     "price_num": 704,
     "discount": 20,
     "url": "https://store.steampowered.com/app/284160/"
+  },
+  {
+    "id": 3321460,
+    "title": "Crimson Desert Enhanced",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798107232",
+    "old_price": "4299 ₽",
+    "price": "3439 ₽",
+    "price_num": 3439,
+    "discount": 20,
+    "url": "https://store.steampowered.com/app/3321460/"
   },
   {
     "id": 1203620,
