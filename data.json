@@ -20,6 +20,16 @@
     "url": "https://store.steampowered.com/app/1326470/"
   },
   {
+    "id": 1144200,
+    "title": "Ready or Not",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+    "old_price": "2240 ₽",
+    "price": "896 ₽",
+    "price_num": 896,
+    "discount": 60,
+    "url": "https://store.steampowered.com/app/1144200/"
+  },
+  {
     "id": 252490,
     "title": "Rust",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
@@ -50,14 +60,14 @@
     "url": "https://store.steampowered.com/app/1245620/"
   },
   {
-    "id": 108600,
-    "title": "Project Zomboid",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-    "old_price": "1050 ₽",
-    "price": "703 ₽",
-    "price_num": 703,
-    "discount": 33,
-    "url": "https://store.steampowered.com/app/108600/"
+    "id": 526870,
+    "title": "Satisfactory",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
+    "old_price": "1300 ₽",
+    "price": "910 ₽",
+    "price_num": 910,
+    "discount": 30,
+    "url": "https://store.steampowered.com/app/526870/"
   },
   {
     "id": 2406770,
@@ -68,16 +78,6 @@
     "price_num": 900,
     "discount": 25,
     "url": "https://store.steampowered.com/app/2406770/"
-  },
-  {
-    "id": 284160,
-    "title": "BeamNG.drive",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1797333371",
-    "old_price": "880 ₽",
-    "price": "704 ₽",
-    "price_num": 704,
-    "discount": 20,
-    "url": "https://store.steampowered.com/app/284160/"
   },
   {
     "id": 3321460,
