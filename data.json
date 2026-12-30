@@ -1,1 +1,102 @@
-{"error": "Missing or generic User-Agent header detected. Please identify your client with a descriptive User-Agent (e.g., 'MyApp/1.0 (contact@example.com)')." }
+[
+  {
+    "id": 2183900,
+    "title": "Warhammer 40,000: Space Marine 2",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
+    "old_price": "3199 ₽",
+    "price": "767 ₽",
+    "price_num": 767,
+    "discount": 76,
+    "url": "https://store.steampowered.com/app/2183900/"
+  },
+  {
+    "id": 1326470,
+    "title": "Sons Of The Forest",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+    "old_price": "1100 ₽",
+    "price": "297 ₽",
+    "price_num": 297,
+    "discount": 73,
+    "url": "https://store.steampowered.com/app/1326470/"
+  },
+  {
+    "id": 1144200,
+    "title": "Ready or Not",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+    "old_price": "2240 ₽",
+    "price": "896 ₽",
+    "price_num": 896,
+    "discount": 60,
+    "url": "https://store.steampowered.com/app/1144200/"
+  },
+  {
+    "id": 252490,
+    "title": "Rust",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+    "old_price": "1699 ₽",
+    "price": "849 ₽",
+    "price_num": 849,
+    "discount": 50,
+    "url": "https://store.steampowered.com/app/252490/"
+  },
+  {
+    "id": 1245620,
+    "title": "ELDEN RING",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+    "old_price": "3599 ₽",
+    "price": "2339 ₽",
+    "price_num": 2339,
+    "discount": 35,
+    "url": "https://store.steampowered.com/app/1245620/"
+  },
+  {
+    "id": 1086940,
+    "title": "Baldur's Gate 3",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+    "old_price": "1999 ₽",
+    "price": "1299 ₽",
+    "price_num": 1299,
+    "discount": 35,
+    "url": "https://store.steampowered.com/app/1086940/"
+  },
+  {
+    "id": 108600,
+    "title": "Project Zomboid",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+    "old_price": "1050 ₽",
+    "price": "703 ₽",
+    "price_num": 703,
+    "discount": 33,
+    "url": "https://store.steampowered.com/app/108600/"
+  },
+  {
+    "id": 2406770,
+    "title": "Bodycam",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+    "old_price": "1200 ₽",
+    "price": "900 ₽",
+    "price_num": 900,
+    "discount": 25,
+    "url": "https://store.steampowered.com/app/2406770/"
+  },
+  {
+    "id": 284160,
+    "title": "BeamNG.drive",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1797333371",
+    "old_price": "880 ₽",
+    "price": "704 ₽",
+    "price_num": 704,
+    "discount": 20,
+    "url": "https://store.steampowered.com/app/284160/"
+  },
+  {
+    "id": 1203620,
+    "title": "Enshrouded",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+    "old_price": "1599 ₽",
+    "price": "1279 ₽",
+    "price_num": 1279,
+    "discount": 20,
+    "url": "https://store.steampowered.com/app/1203620/"
+  }
+]
