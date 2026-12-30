@@ -4,6 +4,7 @@ import hmac
 import json
 import os
 import sqlite3
+import urllib.request
 from urllib.parse import parse_qsl
 from aiohttp import web
 import aiohttp_cors
@@ -19,7 +20,6 @@ FREE_LIMIT = 3
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
 
-# --- ЗАЩИТА: ПРОВЕРКА ОФИЦИАЛЬНОЙ ПОДПИСИ TELEGRAM ---
 def verify_telegram_user(init_data: str) -> int | None:
     if not init_data:
         return None
@@ -39,62 +39,94 @@ def verify_telegram_user(init_data: str) -> int | None:
         return None
     return None
 
-# --- БАЗА ДАННЫХ ---
 def init_db():
     conn = sqlite3.connect("users.db")
     conn.execute("""
         CREATE TABLE IF NOT EXISTS users (
             user_id INTEGER PRIMARY KEY,
             uses_left INTEGER DEFAULT 3,
-            is_vip INTEGER DEFAULT 0
+            is_vip INTEGER DEFAULT 0,
+            alerts_on INTEGER DEFAULT 0
         )
     """)
+    try:
+        conn.execute("ALTER TABLE users ADD COLUMN alerts_on INTEGER DEFAULT 0")
+    except Exception:
+        pass
     conn.commit()
     conn.close()
 
 def get_user_data(user_id: int):
     conn = sqlite3.connect("users.db")
     cur = conn.cursor()
-    cur.execute("SELECT uses_left, is_vip FROM users WHERE user_id = ?", (user_id,))
+    cur.execute("SELECT uses_left, is_vip, alerts_on FROM users WHERE user_id = ?", (user_id,))
     row = cur.fetchone()
     if not row:
-        cur.execute("INSERT INTO users (user_id, uses_left, is_vip) VALUES (?, ?, 0)", (user_id, FREE_LIMIT))
+        cur.execute("INSERT INTO users (user_id, uses_left, is_vip, alerts_on) VALUES (?, ?, 0, 0)", (user_id, FREE_LIMIT))
         conn.commit()
         conn.close()
-        return FREE_LIMIT, 0
+        return FREE_LIMIT, 0, 0
     conn.close()
     return row
 
 def set_vip(user_id: int):
     conn = sqlite3.connect("users.db")
-    conn.execute("INSERT OR IGNORE INTO users (user_id, uses_left, is_vip) VALUES (?, 3, 1)", (user_id,))
-    conn.execute("UPDATE users SET is_vip = 1 WHERE user_id = ?", (user_id,))
+    conn.execute("INSERT OR IGNORE INTO users (user_id, uses_left, is_vip, alerts_on) VALUES (?, 3, 1, 1)", (user_id,))
+    conn.execute("UPDATE users SET is_vip = 1, alerts_on = 1 WHERE user_id = ?", (user_id,))
     conn.commit()
     conn.close()
 
-# --- ЛОГИКА БОТА ---
-def get_kb():
+def fetch_fresh_deals():
+    # Всегда берём самый свежий data.json напрямую из твоего GitHub без перезапуска сервера
+    raw_url = "https://" + "https://githubusercontent.com"
+    try:
+        req = urllib.request.Request(raw_url, headers={"Cache-Control": "no-cache"})
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except Exception:
+        if os.path.exists("data.json"):
+            with open("data.json", "r", encoding="utf-8") as f:
+                return json.load(f)
+    return []
+
+def get_kb(alerts_on=0):
+    alert_text = "🔔 Уведомления о скидках 75%+: ВКЛ" if alerts_on else "🔕 Уведомления о скидках 75%+: ВЫКЛ"
     return InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text="🚀 Открыть пастер", web_app=WebAppInfo(url=GITHUB_SITE_URL))],
-        [InlineKeyboardButton(text=f"⭐ Купить VIP ({VIP_PRICE_STARS} Stars)", callback_data="buy_vip")]
+        [InlineKeyboardButton(text="🚀 Открыть пастер скидок", web_app=WebAppInfo(url=GITHUB_SITE_URL))],
+        [InlineKeyboardButton(text=f"⭐ Купить VIP ({VIP_PRICE_STARS} Stars)", callback_data="buy_vip")],
+        [InlineKeyboardButton(text=alert_text, callback_data="toggle_alerts")]
     ])
 
 @dp.message(Command("start"))
 async def cmd_start(message: types.Message):
-    get_user_data(message.from_user.id)
+    _, _, alerts_on = get_user_data(message.from_user.id)
     await message.answer(
-        "👋 Привет! Нажми кнопку ниже, чтобы открыть пастер.\n"
+        "👋 Привет! Это парсер горячих скидок Steam.\n\n"
         f"🆓 Бесплатно: **{FREE_LIMIT} запуска** с задержкой 15 сек.\n"
-        f"💎 VIP за **{VIP_PRICE_STARS} ⭐**: безлимит и без задержек!",
-        reply_markup=get_kb(),
+        f"💎 VIP за **{VIP_PRICE_STARS} ⭐**: безлимит, без задержек, фильтры и авто-уведомления о скидках от 75%!",
+        reply_markup=get_kb(alerts_on),
         parse_mode="Markdown"
     )
+
+@dp.callback_query(F.data == "toggle_alerts")
+async def toggle_alerts(callback: types.CallbackQuery):
+    _, is_vip, alerts_on = get_user_data(callback.from_user.id)
+    if not is_vip:
+        await callback.answer("🔒 Уведомления о супер-скидках доступны только для VIP!", show_alert=True)
+        return
+    new_state = 0 if alerts_on else 1
+    conn = sqlite3.connect("users.db")
+    conn.execute("UPDATE users SET alerts_on = ? WHERE user_id = ?", (new_state, callback.from_user.id))
+    conn.commit()
+    conn.close()
+    await callback.message.edit_reply_markup(reply_markup=get_kb(new_state))
+    await callback.answer("Настройки уведомлений обновлены!")
 
 @dp.callback_query(F.data == "buy_vip")
 async def buy_vip(callback: types.CallbackQuery):
     await callback.message.answer_invoice(
-        title="VIP-доступ к пастеру",
-        description="Безлимитные запуски без задержек навсегда.",
+        title="VIP-доступ к пастеру Steam",
+        description="Безлимит, без задержек, VIP-фильтры и уведомления о скидках 75%+.",
         payload="vip_forever",
         currency="XTR",
         prices=[LabeledPrice(label="VIP-доступ", amount=VIP_PRICE_STARS)]
@@ -108,29 +140,43 @@ async def pre_checkout(query: PreCheckoutQuery):
 @dp.message(F.successful_payment)
 async def success_pay(message: types.Message):
     set_vip(message.from_user.id)
-    await message.answer("🎉 **VIP активирован!** Обнови страницу пастера.", reply_markup=get_kb(), parse_mode="Markdown")
+    await message.answer("🎉 **VIP активирован!** Теперь тебе доступны фильтры, безлимит и уведомления!", reply_markup=get_kb(1), parse_mode="Markdown")
 
-# --- ЗАЩИЩЁННЫЕ API ДЛЯ САЙТА ---
+# Фоновая рассылка горячих скидок (75%+) для VIP раз в час
+async def vip_notifier_loop():
+    sent_ids = set()
+    while True:
+        await asyncio.sleep(3600)
+        deals = fetch_fresh_deals()
+        hot_deals = [d for d in deals if d.get("discount", 0) >= 75 and d.get("id") not in sent_ids]
+        if not hot_deals:
+            continue
+        conn = sqlite3.connect("users.db")
+        vip_users = [row[0] for row in conn.execute("SELECT user_id FROM users WHERE is_vip = 1 AND alerts_on = 1").fetchall()]
+        conn.close()
+        for deal in hot_deals[:3]:
+            sent_ids.add(deal.get("id"))
+            text = f"🔥 **Супер-скидка -{deal['discount']}%!**\n🎮 {deal['title']}\n💰 Цена: **{deal['price']}** (было {deal['old_price']})\n🔗 [Открыть в Steam]({deal['url']})"
+            for uid in vip_users:
+                try:
+                    await bot.send_message(uid, text, parse_mode="Markdown", disable_web_page_preview=False)
+                except Exception:
+                    pass
+
 async def handle_check(request):
     data = await request.json()
     user_id = verify_telegram_user(data.get("initData", ""))
     if not user_id:
         return web.json_response({"error": "Доступ разрешён только внутри Telegram бота!"}, status=403)
-    
-    uses_left, is_vip = get_user_data(user_id)
-    return web.json_response({
-        "is_vip": bool(is_vip),
-        "uses_left": uses_left,
-        "delay": 0 if is_vip else 15
-    })
+    uses_left, is_vip, _ = get_user_data(user_id)
+    return web.json_response({"is_vip": bool(is_vip), "uses_left": uses_left, "delay": 0 if is_vip else 15})
 
 async def handle_use(request):
     data = await request.json()
     user_id = verify_telegram_user(data.get("initData", ""))
     if not user_id:
         return web.json_response({"error": "Поддельный запрос или открыто вне Telegram"}, status=403)
-
-    uses_left, is_vip = get_user_data(user_id)
+    uses_left, is_vip, _ = get_user_data(user_id)
     if not is_vip:
         if uses_left <= 0:
             return web.json_response({"allowed": False, "error": "Бесплатные попытки закончились! Купи VIP в боте."}, status=402)
@@ -140,18 +186,8 @@ async def handle_use(request):
         conn.close()
         uses_left -= 1
 
-    # Читаем твои актуальные данные парсера из data.json прямо на сервере
-    parser_data = []
-    if os.path.exists("data.json"):
-        with open("data.json", "r", encoding="utf-8") as f:
-            parser_data = json.load(f)
-
-    return web.json_response({
-        "allowed": True,
-        "is_vip": bool(is_vip),
-        "uses_left": 999 if is_vip else uses_left,
-        "items": parser_data
-    })
+    parser_data = fetch_fresh_deals()
+    return web.json_response({"allowed": True, "is_vip": bool(is_vip), "uses_left": 999 if is_vip else uses_left, "items": parser_data})
 
 async def handle_ping(request):
     return web.Response(text="Bot & Secure API are running!")
@@ -159,20 +195,17 @@ async def handle_ping(request):
 async def main():
     init_db()
     app = web.Application()
-    cors = aiohttp_cors.setup(app, defaults={
-        "*": aiohttp_cors.ResourceOptions(allow_credentials=True, expose_headers="*", allow_headers="*")
-    })
-    
+    cors = aiohttp_cors.setup(app, defaults={"*": aiohttp_cors.ResourceOptions(allow_credentials=True, expose_headers="*", allow_headers="*")})
     cors.add(app.router.add_post("/api/check_user", handle_check))
     cors.add(app.router.add_post("/api/use_attempt", handle_use))
     app.router.add_get("/", handle_ping)
 
     runner = web.AppRunner(app)
     await runner.setup()
-    port = int(os.getenv("PORT", 8080))
-    site = web.TCPSite(runner, "0.0.0.0", port)
+    site = web.TCPSite(runner, "0.0.0.0", int(os.getenv("PORT", 8080)))
     await site.start()
 
+    asyncio.create_task(vip_notifier_loop())
     await bot.delete_webhook(drop_pending_updates=True)
     await dp.start_polling(bot)
 
