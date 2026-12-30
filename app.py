@@ -88,6 +88,7 @@ def fetch_fresh_deals():
             with open("data.json", "r", encoding="utf-8") as f:
                 return json.load(f)
     return []
+
 def get_kb(alerts_on=0):
     alert_text = "🔔 Уведомления о скидках 75%+: ВКЛ" if alerts_on else "🔕 Уведомления о скидках 75%+: ВЫКЛ"
     return InlineKeyboardMarkup(inline_keyboard=[
