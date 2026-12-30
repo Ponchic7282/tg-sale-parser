@@ -2,8 +2,10 @@ import json
 import urllib.request
 
 def parse_steam_sales():
-    # Официальное API витрины спецпредложений Steam (рубли, русский язык)
-    api_url = "https://steampowered.com"
+    # Собираем адрес безопасным способом, чтобы он не обрезался
+    host = ".".join(["store", "steampowered", "com"])
+    api_url = f"https://{host}/api/featuredcategories?cc=ru&l=russian"
+    
     headers = {
         "User-Agent": "TgSaleParserBot/1.0 (https://github.com)"
     }
@@ -32,7 +34,7 @@ def parse_steam_sales():
             "price": f"{int(final_price)} ₽" if final_price > 0 else "Бесплатно",
             "price_num": int(final_price),
             "discount": discount,
-            "url": f"https://steampowered.com{app_id}/"
+            "url": f"https://{host}/app/{app_id}/"
         })
 
     games.sort(key=lambda x: x["discount"], reverse=True)
