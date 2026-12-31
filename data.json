@@ -40,6 +40,16 @@
     "url": "https://store.steampowered.com/app/252490/"
   },
   {
+    "id": 1808500,
+    "title": "ARC Raiders",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/04baafaf64a5aa5f46ecda5d71889a4848dc0628/header.jpg?t=1796894673",
+    "old_price": "3220 ₽",
+    "price": "1610 ₽",
+    "price_num": 1610,
+    "discount": 50,
+    "url": "https://store.steampowered.com/app/1808500/"
+  },
+  {
     "id": 1086940,
     "title": "Baldur's Gate 3",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
@@ -58,16 +68,6 @@
     "price_num": 2339,
     "discount": 35,
     "url": "https://store.steampowered.com/app/1245620/"
-  },
-  {
-    "id": 526870,
-    "title": "Satisfactory",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
-    "old_price": "1300 ₽",
-    "price": "910 ₽",
-    "price_num": 910,
-    "discount": 30,
-    "url": "https://store.steampowered.com/app/526870/"
   },
   {
     "id": 2406770,
