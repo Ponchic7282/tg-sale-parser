@@ -1,22 +1,12 @@
 [
   {
-    "id": 1149460,
-    "title": "ICARUS",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/header.jpg",
-    "url": "https://store.steampowered.com/app/1149460/",
-    "old_price": "1400 ₽",
-    "price": "140 ₽",
-    "price_num": 140,
-    "discount": 90
-  },
-  {
-    "id": 281990,
-    "title": "Stellaris",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg",
-    "url": "https://store.steampowered.com/app/281990/",
-    "old_price": "3049 ₽",
-    "price": "304 ₽",
-    "price_num": 304,
+    "id": 582660,
+    "title": "Black Desert",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582660/header.jpg",
+    "url": "https://store.steampowered.com/app/582660/",
+    "old_price": "350 ₽",
+    "price": "35 ₽",
+    "price_num": 35,
     "discount": 90
   },
   {
@@ -38,16 +28,6 @@
     "price": "79 ₽",
     "price_num": 79,
     "discount": 90
-  },
-  {
-    "id": 668580,
-    "title": "Atomic Heart",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg",
-    "url": "https://store.steampowered.com/app/668580/",
-    "old_price": "2499 ₽",
-    "price": "499 ₽",
-    "price_num": 499,
-    "discount": 80
   },
   {
     "id": 620,
@@ -90,16 +70,6 @@
     "discount": 75
   },
   {
-    "id": 270880,
-    "title": "American Truck Simulator",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/header.jpg",
-    "url": "https://store.steampowered.com/app/270880/",
-    "old_price": "1269 ₽",
-    "price": "317 ₽",
-    "price_num": 317,
-    "discount": 75
-  },
-  {
     "id": 546560,
     "title": "Half-Life: Alyx",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg",
@@ -108,16 +78,6 @@
     "price": "662 ₽",
     "price_num": 662,
     "discount": 75
-  },
-  {
-    "id": 1326470,
-    "title": "Sons Of The Forest",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg",
-    "url": "https://store.steampowered.com/app/1326470/",
-    "old_price": "1100 ₽",
-    "price": "297 ₽",
-    "price_num": 297,
-    "discount": 73
   },
   {
     "id": 1304930,
@@ -137,6 +97,16 @@
     "old_price": "2240 ₽",
     "price": "896 ₽",
     "price_num": 896,
+    "discount": 60
+  },
+  {
+    "id": 1466060,
+    "title": "Tainted Grail: The Fall of Avalon",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466060/header.jpg",
+    "url": "https://store.steampowered.com/app/1466060/",
+    "old_price": "1500 ₽",
+    "price": "600 ₽",
+    "price_num": 600,
     "discount": 60
   },
   {
@@ -217,16 +187,6 @@
     "old_price": "1699 ₽",
     "price": "849 ₽",
     "price_num": 849,
-    "discount": 50
-  },
-  {
-    "id": 1167630,
-    "title": "Teardown",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/header.jpg",
-    "url": "https://store.steampowered.com/app/1167630/",
-    "old_price": "1399 ₽",
-    "price": "699 ₽",
-    "price_num": 699,
     "discount": 50
   },
   {
@@ -390,16 +350,6 @@
     "discount": 35
   },
   {
-    "id": 1874880,
-    "title": "Arma Reforger",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874880/header.jpg",
-    "url": "https://store.steampowered.com/app/1874880/",
-    "old_price": "2690 ₽",
-    "price": "1748 ₽",
-    "price_num": 1748,
-    "discount": 35
-  },
-  {
     "id": 2393760,
     "title": "Tall Trails",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393760/header.jpg",
@@ -480,16 +430,6 @@
     "discount": 30
   },
   {
-    "id": 3932890,
-    "title": "Escape from Tarkov",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/header.jpg",
-    "url": "https://store.steampowered.com/app/3932890/",
-    "old_price": "1800 ₽",
-    "price": "1350 ₽",
-    "price_num": 1350,
-    "discount": 25
-  },
-  {
     "id": 2406770,
     "title": "Bodycam",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/header.jpg",
@@ -497,6 +437,16 @@
     "old_price": "1200 ₽",
     "price": "900 ₽",
     "price_num": 900,
+    "discount": 25
+  },
+  {
+    "id": 3932890,
+    "title": "Escape from Tarkov",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/header.jpg",
+    "url": "https://store.steampowered.com/app/3932890/",
+    "old_price": "1800 ₽",
+    "price": "1350 ₽",
+    "price_num": 1350,
     "discount": 25
   },
   {
@@ -530,20 +480,20 @@
     "discount": 25
   },
   {
-    "id": 3321460,
-    "title": "Crimson Desert Enhanced",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/header.jpg",
-    "url": "https://store.steampowered.com/app/3321460/",
-    "old_price": "4299 ₽",
-    "price": "3439 ₽",
-    "price_num": 3439,
+    "id": 3751260,
+    "title": "The Blood of Dawnwalker",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751260/header.jpg",
+    "url": "https://store.steampowered.com/app/3751260/",
+    "old_price": "4999 ₽",
+    "price": "3999 ₽",
+    "price_num": 3999,
     "discount": 20
   },
   {
-    "id": 294100,
-    "title": "RimWorld",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/header.jpg",
-    "url": "https://store.steampowered.com/app/294100/",
+    "id": 2868840,
+    "title": "Slay the Spire 2",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/header.jpg",
+    "url": "https://store.steampowered.com/app/2868840/",
     "old_price": "1099 ₽",
     "price": "879 ₽",
     "price_num": 879,
