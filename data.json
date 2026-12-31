@@ -1,102 +1,732 @@
 [
   {
+    "id": 1149460,
+    "title": "ICARUS",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/header.jpg",
+    "url": "https://store.steampowered.com/app/1149460/",
+    "old_price": "1400 ₽",
+    "price": "140 ₽",
+    "price_num": 140,
+    "discount": 90
+  },
+  {
+    "id": 361420,
+    "title": "ASTRONEER",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/header.jpg",
+    "url": "https://store.steampowered.com/app/361420/",
+    "old_price": "1100 ₽",
+    "price": "110 ₽",
+    "price_num": 110,
+    "discount": 90
+  },
+  {
+    "id": 1307580,
+    "title": "TOEM: A Photo Adventure",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307580/header.jpg",
+    "url": "https://store.steampowered.com/app/1307580/",
+    "old_price": "710 ₽",
+    "price": "71 ₽",
+    "price_num": 71,
+    "discount": 90
+  },
+  {
+    "id": 433340,
+    "title": "Slime Rancher",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg",
+    "url": "https://store.steampowered.com/app/433340/",
+    "old_price": "799 ₽",
+    "price": "79 ₽",
+    "price_num": 79,
+    "discount": 90
+  },
+  {
+    "id": 668580,
+    "title": "Atomic Heart",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg",
+    "url": "https://store.steampowered.com/app/668580/",
+    "old_price": "2499 ₽",
+    "price": "499 ₽",
+    "price_num": 499,
+    "discount": 80
+  },
+  {
+    "id": 620,
+    "title": "Portal 2",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/header.jpg",
+    "url": "https://store.steampowered.com/app/620/",
+    "old_price": "445 ₽",
+    "price": "89 ₽",
+    "price_num": 89,
+    "discount": 80
+  },
+  {
+    "id": 400,
+    "title": "Portal",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/header.jpg",
+    "url": "https://store.steampowered.com/app/400/",
+    "old_price": "445 ₽",
+    "price": "89 ₽",
+    "price_num": 89,
+    "discount": 80
+  },
+  {
     "id": 2183900,
     "title": "Warhammer 40,000: Space Marine 2",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg",
+    "url": "https://store.steampowered.com/app/2183900/",
     "old_price": "3199 ₽",
     "price": "767 ₽",
     "price_num": 767,
-    "discount": 76,
-    "url": "https://store.steampowered.com/app/2183900/"
+    "discount": 76
+  },
+  {
+    "id": 227300,
+    "title": "Euro Truck Simulator 2",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/header.jpg",
+    "url": "https://store.steampowered.com/app/227300/",
+    "old_price": "1269 ₽",
+    "price": "317 ₽",
+    "price_num": 317,
+    "discount": 75
+  },
+  {
+    "id": 270880,
+    "title": "American Truck Simulator",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/header.jpg",
+    "url": "https://store.steampowered.com/app/270880/",
+    "old_price": "1269 ₽",
+    "price": "317 ₽",
+    "price_num": 317,
+    "discount": 75
+  },
+  {
+    "id": 546560,
+    "title": "Half-Life: Alyx",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg",
+    "url": "https://store.steampowered.com/app/546560/",
+    "old_price": "2650 ₽",
+    "price": "662 ₽",
+    "price_num": 662,
+    "discount": 75
   },
   {
     "id": 1326470,
     "title": "Sons Of The Forest",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg",
+    "url": "https://store.steampowered.com/app/1326470/",
     "old_price": "1100 ₽",
     "price": "297 ₽",
     "price_num": 297,
-    "discount": 73,
-    "url": "https://store.steampowered.com/app/1326470/"
+    "discount": 73
+  },
+  {
+    "id": 1304930,
+    "title": "The Outlast Trials",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/header.jpg",
+    "url": "https://store.steampowered.com/app/1304930/",
+    "old_price": "1300 ₽",
+    "price": "390 ₽",
+    "price_num": 390,
+    "discount": 70
+  },
+  {
+    "id": 1158310,
+    "title": "Crusader Kings III",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/header.jpg",
+    "url": "https://store.steampowered.com/app/1158310/",
+    "old_price": "3049 ₽",
+    "price": "914 ₽",
+    "price_num": 914,
+    "discount": 70
   },
   {
     "id": 1144200,
     "title": "Ready or Not",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/header.jpg",
+    "url": "https://store.steampowered.com/app/1144200/",
     "old_price": "2240 ₽",
     "price": "896 ₽",
     "price_num": 896,
-    "discount": 60,
-    "url": "https://store.steampowered.com/app/1144200/"
+    "discount": 60
+  },
+  {
+    "id": 1466060,
+    "title": "Tainted Grail: The Fall of Avalon",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466060/header.jpg",
+    "url": "https://store.steampowered.com/app/1466060/",
+    "old_price": "1500 ₽",
+    "price": "600 ₽",
+    "price_num": 600,
+    "discount": 60
+  },
+  {
+    "id": 594650,
+    "title": "Hunt: Showdown 1896",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/header.jpg",
+    "url": "https://store.steampowered.com/app/594650/",
+    "old_price": "1219 ₽",
+    "price": "487 ₽",
+    "price_num": 487,
+    "discount": 60
+  },
+  {
+    "id": 1740300,
+    "title": "Smushi Come Home",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740300/header.jpg",
+    "url": "https://store.steampowered.com/app/1740300/",
+    "old_price": "710 ₽",
+    "price": "284 ₽",
+    "price_num": 284,
+    "discount": 60
+  },
+  {
+    "id": 420530,
+    "title": "OneShot",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/420530/header.jpg",
+    "url": "https://store.steampowered.com/app/420530/",
+    "old_price": "385 ₽",
+    "price": "154 ₽",
+    "price_num": 154,
+    "discount": 60
+  },
+  {
+    "id": 1089980,
+    "title": "The Henry Stickmin Collection",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089980/header.jpg",
+    "url": "https://store.steampowered.com/app/1089980/",
+    "old_price": "599 ₽",
+    "price": "239 ₽",
+    "price_num": 239,
+    "discount": 60
+  },
+  {
+    "id": 1422650,
+    "title": "Chicken Hill",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422650/header.jpg",
+    "url": "https://store.steampowered.com/app/1422650/",
+    "old_price": "125 ₽",
+    "price": "56 ₽",
+    "price_num": 56,
+    "discount": 55
+  },
+  {
+    "id": 3309750,
+    "title": "As Long As You're Here",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3309750/header.jpg",
+    "url": "https://store.steampowered.com/app/3309750/",
+    "old_price": "385 ₽",
+    "price": "173 ₽",
+    "price_num": 173,
+    "discount": 55
+  },
+  {
+    "id": 1747050,
+    "title": "Sam &amp; Max: Beyond Time and Space",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747050/header.jpg",
+    "url": "https://store.steampowered.com/app/1747050/",
+    "old_price": "855 ₽",
+    "price": "384 ₽",
+    "price_num": 384,
+    "discount": 55
   },
   {
     "id": 252490,
     "title": "Rust",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg",
+    "url": "https://store.steampowered.com/app/252490/",
     "old_price": "1699 ₽",
     "price": "849 ₽",
     "price_num": 849,
-    "discount": 50,
-    "url": "https://store.steampowered.com/app/252490/"
+    "discount": 50
   },
   {
     "id": 1808500,
     "title": "ARC Raiders",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/04baafaf64a5aa5f46ecda5d71889a4848dc0628/header.jpg?t=1796894673",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/header.jpg",
+    "url": "https://store.steampowered.com/app/1808500/",
     "old_price": "3220 ₽",
     "price": "1610 ₽",
     "price_num": 1610,
-    "discount": 50,
-    "url": "https://store.steampowered.com/app/1808500/"
+    "discount": 50
   },
   {
-    "id": 1086940,
-    "title": "Baldur's Gate 3",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-    "old_price": "1999 ₽",
-    "price": "1299 ₽",
-    "price_num": 1299,
-    "discount": 35,
-    "url": "https://store.steampowered.com/app/1086940/"
+    "id": 367520,
+    "title": "Hollow Knight",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
+    "url": "https://store.steampowered.com/app/367520/",
+    "old_price": "550 ₽",
+    "price": "275 ₽",
+    "price_num": 275,
+    "discount": 50
+  },
+  {
+    "id": 1627720,
+    "title": "Lies of P",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg",
+    "url": "https://store.steampowered.com/app/1627720/",
+    "old_price": "3999 ₽",
+    "price": "1999 ₽",
+    "price_num": 1999,
+    "discount": 50
+  },
+  {
+    "id": 2070550,
+    "title": "A Castle Full of Cats",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2070550/header.jpg",
+    "url": "https://store.steampowered.com/app/2070550/",
+    "old_price": "164 ₽",
+    "price": "82 ₽",
+    "price_num": 82,
+    "discount": 50
+  },
+  {
+    "id": 3793580,
+    "title": "MAHOUTEQ!",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3793580/header.jpg",
+    "url": "https://store.steampowered.com/app/3793580/",
+    "old_price": "82 ₽",
+    "price": "41 ₽",
+    "price_num": 41,
+    "discount": 50
+  },
+  {
+    "id": 3247500,
+    "title": "シューターズ レディ！",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247500/header.jpg",
+    "url": "https://store.steampowered.com/app/3247500/",
+    "old_price": "200 ₽",
+    "price": "100 ₽",
+    "price_num": 100,
+    "discount": 50
+  },
+  {
+    "id": 2912430,
+    "title": "Platypus Reclayed",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2912430/header.jpg",
+    "url": "https://store.steampowered.com/app/2912430/",
+    "old_price": "550 ₽",
+    "price": "275 ₽",
+    "price_num": 275,
+    "discount": 50
+  },
+  {
+    "id": 2231450,
+    "title": "Pizza Tower",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231450/header.jpg",
+    "url": "https://store.steampowered.com/app/2231450/",
+    "old_price": "419 ₽",
+    "price": "209 ₽",
+    "price_num": 209,
+    "discount": 50
+  },
+  {
+    "id": 1931770,
+    "title": "Chants of Sennaar",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg",
+    "url": "https://store.steampowered.com/app/1931770/",
+    "old_price": "999 ₽",
+    "price": "499 ₽",
+    "price_num": 499,
+    "discount": 50
+  },
+  {
+    "id": 1144400,
+    "title": "Senren＊Banka",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144400/header.jpg",
+    "url": "https://store.steampowered.com/app/1144400/",
+    "old_price": "899 ₽",
+    "price": "458 ₽",
+    "price_num": 458,
+    "discount": 49
+  },
+  {
+    "id": 1055540,
+    "title": "A Short Hike",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/header.jpg",
+    "url": "https://store.steampowered.com/app/1055540/",
+    "old_price": "195 ₽",
+    "price": "107 ₽",
+    "price_num": 107,
+    "discount": 45
+  },
+  {
+    "id": 2179170,
+    "title": "A Tower Full of Cats",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2179170/header.jpg",
+    "url": "https://store.steampowered.com/app/2179170/",
+    "old_price": "240 ₽",
+    "price": "144 ₽",
+    "price_num": 144,
+    "discount": 40
+  },
+  {
+    "id": 858940,
+    "title": "Flowers -Le volume sur ete-",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858940/header.jpg",
+    "url": "https://store.steampowered.com/app/858940/",
+    "old_price": "435 ₽",
+    "price": "261 ₽",
+    "price_num": 261,
+    "discount": 40
+  },
+  {
+    "id": 2207440,
+    "title": "LOK Digital",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207440/header.jpg",
+    "url": "https://store.steampowered.com/app/2207440/",
+    "old_price": "550 ₽",
+    "price": "330 ₽",
+    "price_num": 330,
+    "discount": 40
+  },
+  {
+    "id": 1926210,
+    "title": "EZ2ON REBOOT : R - PRESTIGE PASS",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1926210/header.jpg",
+    "url": "https://store.steampowered.com/app/1926210/",
+    "old_price": "2222 ₽",
+    "price": "1399 ₽",
+    "price_num": 1399,
+    "discount": 37
   },
   {
     "id": 1245620,
     "title": "ELDEN RING",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
+    "url": "https://store.steampowered.com/app/1245620/",
     "old_price": "3599 ₽",
     "price": "2339 ₽",
     "price_num": 2339,
-    "discount": 35,
-    "url": "https://store.steampowered.com/app/1245620/"
+    "discount": 35
+  },
+  {
+    "id": 1086940,
+    "title": "Baldur's Gate 3",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
+    "url": "https://store.steampowered.com/app/1086940/",
+    "old_price": "1999 ₽",
+    "price": "1299 ₽",
+    "price_num": 1299,
+    "discount": 35
+  },
+  {
+    "id": 2393760,
+    "title": "Tall Trails",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393760/header.jpg",
+    "url": "https://store.steampowered.com/app/2393760/",
+    "old_price": "385 ₽",
+    "price": "250 ₽",
+    "price_num": 250,
+    "discount": 35
+  },
+  {
+    "id": 1530140,
+    "title": "Aventura Copilului Albastru și Urât",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1530140/header.jpg",
+    "url": "https://store.steampowered.com/app/1530140/",
+    "old_price": "61 ₽",
+    "price": "40 ₽",
+    "price_num": 40,
+    "discount": 34
+  },
+  {
+    "id": 2887580,
+    "title": "Active Matter",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2887580/header.jpg",
+    "url": "https://store.steampowered.com/app/2887580/",
+    "old_price": "1499 ₽",
+    "price": "1049 ₽",
+    "price_num": 1049,
+    "discount": 30
+  },
+  {
+    "id": 2721890,
+    "title": "Öoo",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721890/header.jpg",
+    "url": "https://store.steampowered.com/app/2721890/",
+    "old_price": "385 ₽",
+    "price": "269 ₽",
+    "price_num": 269,
+    "discount": 30
+  },
+  {
+    "id": 1260520,
+    "title": "Patrick's Parabox",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260520/header.jpg",
+    "url": "https://store.steampowered.com/app/1260520/",
+    "old_price": "710 ₽",
+    "price": "497 ₽",
+    "price_num": 497,
+    "discount": 30
+  },
+  {
+    "id": 3376990,
+    "title": "Kabuto Park",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3376990/header.jpg",
+    "url": "https://store.steampowered.com/app/3376990/",
+    "old_price": "200 ₽",
+    "price": "140 ₽",
+    "price_num": 140,
+    "discount": 30
+  },
+  {
+    "id": 1040200,
+    "title": "Crime Scene Cleaner",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1040200/header.jpg",
+    "url": "https://store.steampowered.com/app/1040200/",
+    "old_price": "1400 ₽",
+    "price": "980 ₽",
+    "price_num": 980,
+    "discount": 30
+  },
+  {
+    "id": 3932890,
+    "title": "Escape from Tarkov",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/header.jpg",
+    "url": "https://store.steampowered.com/app/3932890/",
+    "old_price": "1800 ₽",
+    "price": "1350 ₽",
+    "price_num": 1350,
+    "discount": 25
   },
   {
     "id": 2406770,
     "title": "Bodycam",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/header.jpg",
+    "url": "https://store.steampowered.com/app/2406770/",
     "old_price": "1200 ₽",
     "price": "900 ₽",
     "price_num": 900,
-    "discount": 25,
-    "url": "https://store.steampowered.com/app/2406770/"
+    "discount": 25
+  },
+  {
+    "id": 3534790,
+    "title": "Mesmalie",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3534790/header.jpg",
+    "url": "https://store.steampowered.com/app/3534790/",
+    "old_price": "390 ₽",
+    "price": "292 ₽",
+    "price_num": 292,
+    "discount": 25
+  },
+  {
+    "id": 1035990,
+    "title": "Dialtown: Phone Dating Sim",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1035990/header.jpg",
+    "url": "https://store.steampowered.com/app/1035990/",
+    "old_price": "126 ₽",
+    "price": "94 ₽",
+    "price_num": 94,
+    "discount": 25
+  },
+  {
+    "id": 1794680,
+    "title": "Vampire Survivors",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/header.jpg",
+    "url": "https://store.steampowered.com/app/1794680/",
+    "old_price": "200 ₽",
+    "price": "150 ₽",
+    "price_num": 150,
+    "discount": 25
   },
   {
     "id": 3321460,
     "title": "Crimson Desert Enhanced",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798107232",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/header.jpg",
+    "url": "https://store.steampowered.com/app/3321460/",
     "old_price": "4299 ₽",
     "price": "3439 ₽",
     "price_num": 3439,
-    "discount": 20,
-    "url": "https://store.steampowered.com/app/3321460/"
+    "discount": 20
   },
   {
-    "id": 1203620,
-    "title": "Enshrouded",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
-    "old_price": "1599 ₽",
-    "price": "1279 ₽",
-    "price_num": 1279,
-    "discount": 20,
-    "url": "https://store.steampowered.com/app/1203620/"
+    "id": 294100,
+    "title": "RimWorld",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/header.jpg",
+    "url": "https://store.steampowered.com/app/294100/",
+    "old_price": "1099 ₽",
+    "price": "879 ₽",
+    "price_num": 879,
+    "discount": 20
+  },
+  {
+    "id": 3751260,
+    "title": "The Blood of Dawnwalker",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751260/header.jpg",
+    "url": "https://store.steampowered.com/app/3751260/",
+    "old_price": "4999 ₽",
+    "price": "3999 ₽",
+    "price_num": 3999,
+    "discount": 20
+  },
+  {
+    "id": 2291760,
+    "title": "Papa's Freezeria Deluxe",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2291760/header.jpg",
+    "url": "https://store.steampowered.com/app/2291760/",
+    "old_price": "240 ₽",
+    "price": "192 ₽",
+    "price_num": 192,
+    "discount": 20
+  },
+  {
+    "id": 3097300,
+    "title": "Creature Kitchen",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/header.jpg",
+    "url": "https://store.steampowered.com/app/3097300/",
+    "old_price": "320 ₽",
+    "price": "256 ₽",
+    "price_num": 256,
+    "discount": 20
+  },
+  {
+    "id": 2702170,
+    "title": "Strange Jigsaws",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2702170/header.jpg",
+    "url": "https://store.steampowered.com/app/2702170/",
+    "old_price": "200 ₽",
+    "price": "160 ₽",
+    "price_num": 160,
+    "discount": 20
+  },
+  {
+    "id": 1696770,
+    "title": "The Mermaid Mask",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1696770/header.jpg",
+    "url": "https://store.steampowered.com/app/1696770/",
+    "old_price": "855 ₽",
+    "price": "684 ₽",
+    "price_num": 684,
+    "discount": 20
+  },
+  {
+    "id": 4585340,
+    "title": "Horse Magnifier: The Full Horse",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4585340/header.jpg",
+    "url": "https://store.steampowered.com/app/4585340/",
+    "old_price": "150 ₽",
+    "price": "120 ₽",
+    "price_num": 120,
+    "discount": 20
+  },
+  {
+    "id": 3599690,
+    "title": "Funi Raccoon Game",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3599690/header.jpg",
+    "url": "https://store.steampowered.com/app/3599690/",
+    "old_price": "460 ₽",
+    "price": "368 ₽",
+    "price_num": 368,
+    "discount": 20
+  },
+  {
+    "id": 4259360,
+    "title": "Milki Delivery",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259360/header.jpg",
+    "url": "https://store.steampowered.com/app/4259360/",
+    "old_price": "300 ₽",
+    "price": "240 ₽",
+    "price_num": 240,
+    "discount": 20
+  },
+  {
+    "id": 4088360,
+    "title": "Funeral for the Sun",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4088360/header.jpg",
+    "url": "https://store.steampowered.com/app/4088360/",
+    "old_price": "890 ₽",
+    "price": "712 ₽",
+    "price_num": 712,
+    "discount": 20
+  },
+  {
+    "id": 1684410,
+    "title": "Seal World",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684410/header.jpg",
+    "url": "https://store.steampowered.com/app/1684410/",
+    "old_price": "200 ₽",
+    "price": "160 ₽",
+    "price_num": 160,
+    "discount": 20
+  },
+  {
+    "id": 4169820,
+    "title": "永恒与星辰与日常",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4169820/header.jpg",
+    "url": "https://store.steampowered.com/app/4169820/",
+    "old_price": "240 ₽",
+    "price": "192 ₽",
+    "price_num": 192,
+    "discount": 20
+  },
+  {
+    "id": 3144010,
+    "title": "Usagi Shima: Bunny Island",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3144010/header.jpg",
+    "url": "https://store.steampowered.com/app/3144010/",
+    "old_price": "254 ₽",
+    "price": "203 ₽",
+    "price_num": 203,
+    "discount": 20
+  },
+  {
+    "id": 3752270,
+    "title": "DELTARUNE Soundtrack",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3752270/header.jpg",
+    "url": "https://store.steampowered.com/app/3752270/",
+    "old_price": "629 ₽",
+    "price": "503 ₽",
+    "price_num": 503,
+    "discount": 20
+  },
+  {
+    "id": 1671210,
+    "title": "DELTARUNE",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671210/header.jpg",
+    "url": "https://store.steampowered.com/app/1671210/",
+    "old_price": "1099 ₽",
+    "price": "879 ₽",
+    "price_num": 879,
+    "discount": 20
+  },
+  {
+    "id": 4019220,
+    "title": "Dressmaker",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/header.jpg",
+    "url": "https://store.steampowered.com/app/4019220/",
+    "old_price": "666 ₽",
+    "price": "532 ₽",
+    "price_num": 532,
+    "discount": 20
+  },
+  {
+    "id": 3054820,
+    "title": "でびるコネクショん",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3054820/header.jpg",
+    "url": "https://store.steampowered.com/app/3054820/",
+    "old_price": "999 ₽",
+    "price": "899 ₽",
+    "price_num": 899,
+    "discount": 10
+  },
+  {
+    "id": 2112520,
+    "title": "её слёзы были моим светом",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2112520/header.jpg",
+    "url": "https://store.steampowered.com/app/2112520/",
+    "old_price": "100 ₽",
+    "price": "90 ₽",
+    "price_num": 90,
+    "discount": 10
+  },
+  {
+    "id": 3238580,
+    "title": "A World of Keflings",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3238580/header.jpg",
+    "url": "https://store.steampowered.com/app/3238580/",
+    "old_price": "460 ₽",
+    "price": "414 ₽",
+    "price_num": 414,
+    "discount": 10
   }
 ]
