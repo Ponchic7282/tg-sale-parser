@@ -13,13 +13,16 @@
         .free { background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3); }
         .vip { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; border: 1px solid #a855f7; box-shadow: 0 0 12px rgba(168, 85, 247, 0.3); }
         .info { font-size: 13px; color: #94a3b8; margin-bottom: 14px; }
-        .main-btn { background: linear-gradient(135deg, #3b82f6, #2563eb); color: white; border: none; padding: 14px; font-size: 16px; font-weight: 600; border-radius: 12px; cursor: pointer; width: 100%; max-width: 440px; display: block; margin: 0 auto 16px; }
+        .main-btn { background: linear-gradient(135deg, #3b82f6, #2563eb); color: white; border: none; padding: 14px; font-size: 16px; font-weight: 600; border-radius: 12px; cursor: pointer; width: 100%; max-width: 440px; display: block; margin: 0 auto 16px; transition: opacity 0.2s; }
         .main-btn:disabled { background: #334155; color: #64748b; cursor: not-allowed; }
         .controls { max-width: 440px; margin: 0 auto 16px; display: none; }
-        .search-input { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #334155; background: #1e293b; color: white; font-size: 14px; margin-bottom: 10px; }
-        .filters { display: flex; gap: 8px; flex-wrap: wrap; }
-        .filter-btn { flex: 1; padding: 8px 10px; border-radius: 8px; border: 1px solid #334155; background: #1e293b; color: #cbd5e1; font-size: 12px; cursor: pointer; }
-        .filter-btn.active { background: #7e22ce; border-color: #a855f7; color: white; }
+        .search-row { display: flex; gap: 8px; margin-bottom: 10px; }
+        .search-input { flex: 1; padding: 12px; border-radius: 10px; border: 1px solid #334155; background: #1e293b; color: white; font-size: 14px; }
+        .sort-select { padding: 10px; border-radius: 10px; border: 1px solid #334155; background: #1e293b; color: #e2e8f0; font-size: 13px; cursor: pointer; }
+        .filters { display: flex; gap: 6px; flex-wrap: wrap; }
+        .filter-btn { flex: 1; min-width: 85px; padding: 8px 6px; border-radius: 8px; border: 1px solid #334155; background: #1e293b; color: #cbd5e1; font-size: 12px; cursor: pointer; }
+        .filter-btn.active { background: #7e22ce; border-color: #a855f7; color: white; font-weight: 600; }
+        .stats-bar { max-width: 440px; margin: 0 auto 12px; font-size: 13px; color: #94a3b8; display: flex; justify-content: space-between; align-items: center; }
         .grid { max-width: 440px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
         .card { background: #1e293b; border-radius: 12px; overflow: hidden; border: 1px solid #334155; display: flex; flex-direction: column; }
         .card img { width: 100%; height: 150px; object-fit: cover; background: #0f172a; }
@@ -30,7 +33,11 @@
         .prices { text-align: right; }
         .old-price { text-decoration: line-through; color: #64748b; font-size: 12px; display: block; }
         .new-price { color: #38bdf8; font-weight: 700; font-size: 16px; }
-        .steam-link { display: block; text-align: center; background: #334155; color: #e2e8f0; text-decoration: none; padding: 8px; border-radius: 8px; margin-top: 10px; font-size: 13px; font-weight: 600; }
+        .steam-link { display: block; text-align: center; background: #334155; color: #e2e8f0; text-decoration: none; padding: 9px; border-radius: 8px; margin-top: 10px; font-size: 13px; font-weight: 600; }
+        .vip-banner { background: linear-gradient(135deg, rgba(126, 34, 206, 0.25), rgba(37, 99, 235, 0.25)); border: 1px solid #a855f7; border-radius: 14px; padding: 18px; text-align: center; margin-top: 8px; }
+        .vip-banner h3 { color: #e9d5ff; font-size: 16px; margin-bottom: 6px; }
+        .vip-banner p { color: #cbd5e1; font-size: 13px; margin-bottom: 12px; line-height: 1.4; }
+        .vip-banner-btn { background: linear-gradient(135deg, #9333ea, #7e22ce); color: white; border: none; padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 14px; cursor: pointer; width: 100%; }
     </style>
 </head>
 <body>
@@ -41,19 +48,29 @@
     </div>
     <button id="run-btn" class="main-btn" onclick="startParser()" disabled>🚀 Показать горячие скидки</button>
     <div id="controls" class="controls">
-        <input type="text" id="search-box" class="search-input" placeholder="🔍 Поиск игры по названию..." oninput="renderGames()">
+        <div class="search-row">
+            <input type="text" id="search-box" class="search-input" placeholder="🔍 Поиск игры..." oninput="renderGames()">
+            <select id="sort-box" class="sort-select" onchange="renderGames()">
+                <option value="discount">🔥 По скидке</option>
+                <option value="cheap">💸 Дешевле</option>
+                <option value="expensive">💎 Дороже</option>
+            </select>
+        </div>
         <div class="filters">
             <button class="filter-btn active" id="f-all" onclick="setFilter('all')">Все игры</button>
-            <button class="filter-btn" id="f-50" onclick="setFilter('50')">🔒 Скидка 50%+</button>
+            <button class="filter-btn" id="f-50" onclick="setFilter('50')">🔒 50%+</button>
+            <button class="filter-btn" id="f-75" onclick="setFilter('75')">🔒 75%+</button>
             <button class="filter-btn" id="f-500" onclick="setFilter('500')">🔒 До 500 ₽</button>
         </div>
     </div>
+    <div id="stats-bar" class="stats-bar" style="display:none;"></div>
     <div id="results" class="grid"></div>
     <script>
         const API_URL = "https://" + ["kw3o-mp2o-dvzm", "gw-1a", "dockhost", "net"].join(".");
         let userDelay = 15;
         let isVip = false;
         let allGames = [];
+        let totalAvailable = 0;
         let currentFilter = 'all';
 
         const tg = window.Telegram ? window.Telegram.WebApp : null;
@@ -82,14 +99,15 @@
                 if (isVip) {
                     badge.className = "badge vip";
                     badge.innerText = "💎 VIP-ТАРИФ АКТИВЕН";
-                    info.innerText = "Безлимитные запуски • Без задержек • Все фильтры открыты";
+                    info.innerText = "Полный каталог игр • Без задержек • Все фильтры открыты";
                     btn.disabled = false;
-                    document.getElementById("f-50").innerText = "🔥 Скидка 50%+";
+                    document.getElementById("f-50").innerText = "🔥 50%+";
+                    document.getElementById("f-75").innerText = "⚡ 75%+";
                     document.getElementById("f-500").innerText = "💰 До 500 ₽";
                 } else {
                     badge.className = "badge free";
                     badge.innerText = "🆓 БЕСПЛАТНЫЙ ТАРИФ";
-                    info.innerText = `Осталось бесплатных запусков: ${data.uses_left} (Задержка: ${userDelay} сек)`;
+                    info.innerText = `Осталось запусков: ${data.uses_left} (Топ-10 игр, задержка ${userDelay} сек)`;
                     btn.disabled = data.uses_left <= 0;
                     if (data.uses_left <= 0) info.innerText = "❌ Бесплатные попытки закончились! Купи VIP за 15 ⭐ в боте.";
                 }
@@ -109,21 +127,46 @@
             renderGames();
         }
 
+        function closeForVip() {
+            if (tg && tg.showAlert) {
+                tg.showAlert("Закрой окно парсера и нажми кнопку «⭐ Купить VIP (15 Stars)» в меню бота!");
+            }
+        }
+
         function renderGames() {
             const resultsDiv = document.getElementById("results");
+            const statsBar = document.getElementById("stats-bar");
             const query = document.getElementById("search-box").value.toLowerCase();
+            const sortType = document.getElementById("sort-box").value;
             resultsDiv.innerHTML = "";
 
-            const filtered = allGames.filter(item => {
+            let filtered = allGames.filter(item => {
                 const matchName = (item.title || "").toLowerCase().includes(query);
                 if (!matchName) return false;
                 if (currentFilter === '50') return (item.discount || 0) >= 50;
+                if (currentFilter === '75') return (item.discount || 0) >= 75;
                 if (currentFilter === '500') return (item.price_num || 9999) <= 500;
                 return true;
             });
 
+            if (sortType === 'cheap') {
+                filtered.sort((a, b) => (a.price_num || 0) - (b.price_num || 0));
+            } else if (sortType === 'expensive') {
+                filtered.sort((a, b) => (b.price_num || 0) - (a.price_num || 0));
+            } else {
+                filtered.sort((a, b) => (b.discount || 0) - (a.discount || 0));
+            }
+
+            statsBar.style.display = "flex";
+            if (isVip) {
+                statsBar.innerHTML = `<span>Показано игр: <b>${filtered.length}</b></span><span>👑 Полный доступ</span>`;
+            } else {
+                const totalText = totalAvailable > allGames.length ? ` из ${totalAvailable}` : "";
+                statsBar.innerHTML = `<span>Показано: <b>${filtered.length}${totalText}</b></span><span>🔒 Лимит: 10 игр</span>`;
+            }
+
             if (filtered.length === 0) {
-                resultsDiv.innerHTML = "<p style='text-align:center;color:#94a3b8;'>По вашему запросу ничего не найдено.</p>";
+                resultsDiv.innerHTML = "<p style='text-align:center;color:#94a3b8;margin-top:16px;'>По вашему запросу ничего не найдено.</p>";
                 return;
             }
 
@@ -146,6 +189,17 @@
                     </div>
                 `;
             });
+
+            if (!isVip && totalAvailable > allGames.length) {
+                const hiddenCount = totalAvailable - allGames.length;
+                resultsDiv.innerHTML += `
+                    <div class="vip-banner">
+                        <h3>🔒 Скрыто ещё ${hiddenCount} игр со скидками!</h3>
+                        <p>В бесплатном режиме показаны только первые 10 игр. Оформи VIP за 15 ⭐ в боте, чтобы открыть весь каталог, фильтры и убрать задержку.</p>
+                        <button class="vip-banner-btn" onclick="closeForVip()">👑 Как открыть все игры</button>
+                    </div>
+                `;
+            }
         }
 
         async function startParser() {
@@ -173,7 +227,8 @@
                 return;
             }
 
-            allGames = Array.isArray(data.items) ? data.items : new Array();
+            allGames = Array.isArray(data.items) ? data.items : [];
+            totalAvailable = data.total_available || allGames.length;
             document.getElementById("controls").style.display = "block";
             renderGames();
             checkAccess();
