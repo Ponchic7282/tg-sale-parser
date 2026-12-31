@@ -10,13 +10,13 @@
     "discount": 90
   },
   {
-    "id": 361420,
-    "title": "ASTRONEER",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/header.jpg",
-    "url": "https://store.steampowered.com/app/361420/",
-    "old_price": "1100 ₽",
-    "price": "110 ₽",
-    "price_num": 110,
+    "id": 281990,
+    "title": "Stellaris",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg",
+    "url": "https://store.steampowered.com/app/281990/",
+    "old_price": "3049 ₽",
+    "price": "304 ₽",
+    "price_num": 304,
     "discount": 90
   },
   {
@@ -130,16 +130,6 @@
     "discount": 70
   },
   {
-    "id": 1158310,
-    "title": "Crusader Kings III",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/header.jpg",
-    "url": "https://store.steampowered.com/app/1158310/",
-    "old_price": "3049 ₽",
-    "price": "914 ₽",
-    "price_num": 914,
-    "discount": 70
-  },
-  {
     "id": 1144200,
     "title": "Ready or Not",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/header.jpg",
@@ -147,16 +137,6 @@
     "old_price": "2240 ₽",
     "price": "896 ₽",
     "price_num": 896,
-    "discount": 60
-  },
-  {
-    "id": 1466060,
-    "title": "Tainted Grail: The Fall of Avalon",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466060/header.jpg",
-    "url": "https://store.steampowered.com/app/1466060/",
-    "old_price": "1500 ₽",
-    "price": "600 ₽",
-    "price_num": 600,
     "discount": 60
   },
   {
@@ -240,13 +220,13 @@
     "discount": 50
   },
   {
-    "id": 1808500,
-    "title": "ARC Raiders",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/header.jpg",
-    "url": "https://store.steampowered.com/app/1808500/",
-    "old_price": "3220 ₽",
-    "price": "1610 ₽",
-    "price_num": 1610,
+    "id": 1167630,
+    "title": "Teardown",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/header.jpg",
+    "url": "https://store.steampowered.com/app/1167630/",
+    "old_price": "1399 ₽",
+    "price": "699 ₽",
+    "price_num": 699,
     "discount": 50
   },
   {
@@ -257,16 +237,6 @@
     "old_price": "550 ₽",
     "price": "275 ₽",
     "price_num": 275,
-    "discount": 50
-  },
-  {
-    "id": 1627720,
-    "title": "Lies of P",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg",
-    "url": "https://store.steampowered.com/app/1627720/",
-    "old_price": "3999 ₽",
-    "price": "1999 ₽",
-    "price_num": 1999,
     "discount": 50
   },
   {
@@ -350,6 +320,16 @@
     "discount": 45
   },
   {
+    "id": 413150,
+    "title": "Stardew Valley",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+    "url": "https://store.steampowered.com/app/413150/",
+    "old_price": "299 ₽",
+    "price": "179 ₽",
+    "price_num": 179,
+    "discount": 40
+  },
+  {
     "id": 2179170,
     "title": "A Tower Full of Cats",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2179170/header.jpg",
@@ -410,6 +390,16 @@
     "discount": 35
   },
   {
+    "id": 1874880,
+    "title": "Arma Reforger",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874880/header.jpg",
+    "url": "https://store.steampowered.com/app/1874880/",
+    "old_price": "2690 ₽",
+    "price": "1748 ₽",
+    "price_num": 1748,
+    "discount": 35
+  },
+  {
     "id": 2393760,
     "title": "Tall Trails",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393760/header.jpg",
@@ -428,6 +418,16 @@
     "price": "40 ₽",
     "price_num": 40,
     "discount": 34
+  },
+  {
+    "id": 1623730,
+    "title": "Palworld",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/header.jpg",
+    "url": "https://store.steampowered.com/app/1623730/",
+    "old_price": "1100 ₽",
+    "price": "770 ₽",
+    "price_num": 770,
+    "discount": 30
   },
   {
     "id": 2887580,
@@ -550,16 +550,6 @@
     "discount": 20
   },
   {
-    "id": 3751260,
-    "title": "The Blood of Dawnwalker",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751260/header.jpg",
-    "url": "https://store.steampowered.com/app/3751260/",
-    "old_price": "4999 ₽",
-    "price": "3999 ₽",
-    "price_num": 3999,
-    "discount": 20
-  },
-  {
     "id": 2291760,
     "title": "Papa's Freezeria Deluxe",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2291760/header.jpg",
@@ -610,16 +600,6 @@
     "discount": 20
   },
   {
-    "id": 3599690,
-    "title": "Funi Raccoon Game",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3599690/header.jpg",
-    "url": "https://store.steampowered.com/app/3599690/",
-    "old_price": "460 ₽",
-    "price": "368 ₽",
-    "price_num": 368,
-    "discount": 20
-  },
-  {
     "id": 4259360,
     "title": "Milki Delivery",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259360/header.jpg",
@@ -627,6 +607,16 @@
     "old_price": "300 ₽",
     "price": "240 ₽",
     "price_num": 240,
+    "discount": 20
+  },
+  {
+    "id": 3599690,
+    "title": "Funi Raccoon Game",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3599690/header.jpg",
+    "url": "https://store.steampowered.com/app/3599690/",
+    "old_price": "460 ₽",
+    "price": "368 ₽",
+    "price_num": 368,
     "discount": 20
   },
   {
