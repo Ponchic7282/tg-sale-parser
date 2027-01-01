@@ -10,13 +10,13 @@
     "discount": 90
   },
   {
-    "id": 281990,
-    "title": "Stellaris",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg",
-    "url": "https://store.steampowered.com/app/281990/",
-    "old_price": "3049 ₽",
-    "price": "304 ₽",
-    "price_num": 304,
+    "id": 361420,
+    "title": "ASTRONEER",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/header.jpg",
+    "url": "https://store.steampowered.com/app/361420/",
+    "old_price": "1100 ₽",
+    "price": "110 ₽",
+    "price_num": 110,
     "discount": 90
   },
   {
@@ -110,16 +110,6 @@
     "discount": 73
   },
   {
-    "id": 1304930,
-    "title": "The Outlast Trials",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/header.jpg",
-    "url": "https://store.steampowered.com/app/1304930/",
-    "old_price": "1300 ₽",
-    "price": "390 ₽",
-    "price_num": 390,
-    "discount": 70
-  },
-  {
     "id": 1144200,
     "title": "Ready or Not",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/header.jpg",
@@ -210,23 +200,33 @@
     "discount": 50
   },
   {
-    "id": 1627720,
-    "title": "Lies of P",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg",
-    "url": "https://store.steampowered.com/app/1627720/",
-    "old_price": "3999 ₽",
-    "price": "1999 ₽",
-    "price_num": 1999,
+    "id": 1808500,
+    "title": "ARC Raiders",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/header.jpg",
+    "url": "https://store.steampowered.com/app/1808500/",
+    "old_price": "3220 ₽",
+    "price": "1610 ₽",
+    "price_num": 1610,
     "discount": 50
   },
   {
-    "id": 393380,
-    "title": "Squad",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/header.jpg",
-    "url": "https://store.steampowered.com/app/393380/",
-    "old_price": "1798 ₽",
-    "price": "899 ₽",
-    "price_num": 899,
+    "id": 367520,
+    "title": "Hollow Knight",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
+    "url": "https://store.steampowered.com/app/367520/",
+    "old_price": "550 ₽",
+    "price": "275 ₽",
+    "price_num": 275,
+    "discount": 50
+  },
+  {
+    "id": 1167630,
+    "title": "Teardown",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/header.jpg",
+    "url": "https://store.steampowered.com/app/1167630/",
+    "old_price": "1399 ₽",
+    "price": "699 ₽",
+    "price_num": 699,
     "discount": 50
   },
   {
@@ -350,6 +350,16 @@
     "discount": 40
   },
   {
+    "id": 4001890,
+    "title": "How to Fish",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/header.jpg",
+    "url": "https://store.steampowered.com/app/4001890/",
+    "old_price": "359 ₽",
+    "price": "222 ₽",
+    "price_num": 222,
+    "discount": 38
+  },
+  {
     "id": 1926210,
     "title": "EZ2ON REBOOT : R - PRESTIGE PASS",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1926210/header.jpg",
@@ -410,13 +420,23 @@
     "discount": 34
   },
   {
-    "id": 686060,
-    "title": "Mewgenics",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/header.jpg",
-    "url": "https://store.steampowered.com/app/686060/",
-    "old_price": "1100 ₽",
-    "price": "770 ₽",
-    "price_num": 770,
+    "id": 108600,
+    "title": "Project Zomboid",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg",
+    "url": "https://store.steampowered.com/app/108600/",
+    "old_price": "1050 ₽",
+    "price": "703 ₽",
+    "price_num": 703,
+    "discount": 33
+  },
+  {
+    "id": 739630,
+    "title": "Phasmophobia",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/header.jpg",
+    "url": "https://store.steampowered.com/app/739630/",
+    "old_price": "849 ₽",
+    "price": "594 ₽",
+    "price_num": 594,
     "discount": 30
   },
   {
@@ -427,16 +447,6 @@
     "old_price": "1499 ₽",
     "price": "1049 ₽",
     "price_num": 1049,
-    "discount": 30
-  },
-  {
-    "id": 739630,
-    "title": "Phasmophobia",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/header.jpg",
-    "url": "https://store.steampowered.com/app/739630/",
-    "old_price": "849 ₽",
-    "price": "594 ₽",
-    "price_num": 594,
     "discount": 30
   },
   {
@@ -480,16 +490,6 @@
     "discount": 30
   },
   {
-    "id": 3932890,
-    "title": "Escape from Tarkov",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/header.jpg",
-    "url": "https://store.steampowered.com/app/3932890/",
-    "old_price": "1800 ₽",
-    "price": "1350 ₽",
-    "price_num": 1350,
-    "discount": 25
-  },
-  {
     "id": 2406770,
     "title": "Bodycam",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/header.jpg",
@@ -497,6 +497,16 @@
     "old_price": "1200 ₽",
     "price": "900 ₽",
     "price_num": 900,
+    "discount": 25
+  },
+  {
+    "id": 3932890,
+    "title": "Escape from Tarkov",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/header.jpg",
+    "url": "https://store.steampowered.com/app/3932890/",
+    "old_price": "1800 ₽",
+    "price": "1350 ₽",
+    "price_num": 1350,
     "discount": 25
   },
   {
@@ -567,6 +577,16 @@
     "old_price": "1599 ₽",
     "price": "1279 ₽",
     "price_num": 1279,
+    "discount": 20
+  },
+  {
+    "id": 3751260,
+    "title": "The Blood of Dawnwalker",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751260/header.jpg",
+    "url": "https://store.steampowered.com/app/3751260/",
+    "old_price": "4999 ₽",
+    "price": "3999 ₽",
+    "price_num": 3999,
     "discount": 20
   },
   {
