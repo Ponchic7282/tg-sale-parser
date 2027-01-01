@@ -1,12 +1,12 @@
 [
   {
-    "id": 582660,
-    "title": "Black Desert",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582660/header.jpg",
-    "url": "https://store.steampowered.com/app/582660/",
-    "old_price": "350 ₽",
-    "price": "35 ₽",
-    "price_num": 35,
+    "id": 1149460,
+    "title": "ICARUS",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/header.jpg",
+    "url": "https://store.steampowered.com/app/1149460/",
+    "old_price": "1400 ₽",
+    "price": "140 ₽",
+    "price_num": 140,
     "discount": 90
   },
   {
@@ -100,14 +100,14 @@
     "discount": 75
   },
   {
-    "id": 1304930,
-    "title": "The Outlast Trials",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/header.jpg",
-    "url": "https://store.steampowered.com/app/1304930/",
-    "old_price": "1300 ₽",
-    "price": "390 ₽",
-    "price_num": 390,
-    "discount": 70
+    "id": 1326470,
+    "title": "Sons Of The Forest",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg",
+    "url": "https://store.steampowered.com/app/1326470/",
+    "old_price": "1100 ₽",
+    "price": "297 ₽",
+    "price_num": 297,
+    "discount": 73
   },
   {
     "id": 1144200,
@@ -117,6 +117,16 @@
     "old_price": "2240 ₽",
     "price": "896 ₽",
     "price_num": 896,
+    "discount": 60
+  },
+  {
+    "id": 594650,
+    "title": "Hunt: Showdown 1896",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/header.jpg",
+    "url": "https://store.steampowered.com/app/594650/",
+    "old_price": "1219 ₽",
+    "price": "487 ₽",
+    "price_num": 487,
     "discount": 60
   },
   {
@@ -200,6 +210,16 @@
     "discount": 50
   },
   {
+    "id": 1627720,
+    "title": "Lies of P",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg",
+    "url": "https://store.steampowered.com/app/1627720/",
+    "old_price": "3999 ₽",
+    "price": "1999 ₽",
+    "price_num": 1999,
+    "discount": 50
+  },
+  {
     "id": 367520,
     "title": "Hollow Knight",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
@@ -207,6 +227,16 @@
     "old_price": "550 ₽",
     "price": "275 ₽",
     "price_num": 275,
+    "discount": 50
+  },
+  {
+    "id": 393380,
+    "title": "Squad",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/header.jpg",
+    "url": "https://store.steampowered.com/app/393380/",
+    "old_price": "1798 ₽",
+    "price": "899 ₽",
+    "price_num": 899,
     "discount": 50
   },
   {
@@ -240,16 +270,6 @@
     "discount": 50
   },
   {
-    "id": 2912430,
-    "title": "Platypus Reclayed",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2912430/header.jpg",
-    "url": "https://store.steampowered.com/app/2912430/",
-    "old_price": "550 ₽",
-    "price": "275 ₽",
-    "price_num": 275,
-    "discount": 50
-  },
-  {
     "id": 2231450,
     "title": "Pizza Tower",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231450/header.jpg",
@@ -278,6 +298,16 @@
     "price": "458 ₽",
     "price_num": 458,
     "discount": 49
+  },
+  {
+    "id": 1584090,
+    "title": "东方夜雀食堂 - Touhou Mystia's Izakaya",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584090/header.jpg",
+    "url": "https://store.steampowered.com/app/1584090/",
+    "old_price": "519 ₽",
+    "price": "269 ₽",
+    "price_num": 269,
+    "discount": 48
   },
   {
     "id": 1055540,
@@ -390,20 +420,10 @@
     "discount": 34
   },
   {
-    "id": 2622380,
-    "title": "ELDEN RING NIGHTREIGN",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/header.jpg",
-    "url": "https://store.steampowered.com/app/2622380/",
-    "old_price": "2849 ₽",
-    "price": "1994 ₽",
-    "price_num": 1994,
-    "discount": 30
-  },
-  {
-    "id": 1623730,
-    "title": "Palworld",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/header.jpg",
-    "url": "https://store.steampowered.com/app/1623730/",
+    "id": 686060,
+    "title": "Mewgenics",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/header.jpg",
+    "url": "https://store.steampowered.com/app/686060/",
     "old_price": "1100 ₽",
     "price": "770 ₽",
     "price_num": 770,
@@ -517,6 +537,16 @@
     "old_price": "4299 ₽",
     "price": "3439 ₽",
     "price_num": 3439,
+    "discount": 20
+  },
+  {
+    "id": 294100,
+    "title": "RimWorld",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/header.jpg",
+    "url": "https://store.steampowered.com/app/294100/",
+    "old_price": "1099 ₽",
+    "price": "879 ₽",
+    "price_num": 879,
     "discount": 20
   },
   {
