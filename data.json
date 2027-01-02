@@ -160,6 +160,16 @@
     "discount": 60
   },
   {
+    "id": 221100,
+    "title": "DayZ",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg",
+    "url": "https://store.steampowered.com/app/221100/",
+    "old_price": "2790 ₽",
+    "price": "1255 ₽",
+    "price_num": 1255,
+    "discount": 55
+  },
+  {
     "id": 1422650,
     "title": "Chicken Hill",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422650/header.jpg",
@@ -210,6 +220,16 @@
     "discount": 50
   },
   {
+    "id": 1167630,
+    "title": "Teardown",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/header.jpg",
+    "url": "https://store.steampowered.com/app/1167630/",
+    "old_price": "1399 ₽",
+    "price": "699 ₽",
+    "price_num": 699,
+    "discount": 50
+  },
+  {
     "id": 367520,
     "title": "Hollow Knight",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
@@ -220,13 +240,13 @@
     "discount": 50
   },
   {
-    "id": 1167630,
-    "title": "Teardown",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/header.jpg",
-    "url": "https://store.steampowered.com/app/1167630/",
-    "old_price": "1399 ₽",
-    "price": "699 ₽",
-    "price_num": 699,
+    "id": 393380,
+    "title": "Squad",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/header.jpg",
+    "url": "https://store.steampowered.com/app/393380/",
+    "old_price": "1798 ₽",
+    "price": "899 ₽",
+    "price_num": 899,
     "discount": 50
   },
   {
@@ -300,6 +320,16 @@
     "discount": 48
   },
   {
+    "id": 251570,
+    "title": "7 Days to Die",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg",
+    "url": "https://store.steampowered.com/app/251570/",
+    "old_price": "1500 ₽",
+    "price": "825 ₽",
+    "price_num": 825,
+    "discount": 45
+  },
+  {
     "id": 1055540,
     "title": "A Short Hike",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/header.jpg",
@@ -308,16 +338,6 @@
     "price": "107 ₽",
     "price_num": 107,
     "discount": 45
-  },
-  {
-    "id": 413150,
-    "title": "Stardew Valley",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
-    "url": "https://store.steampowered.com/app/413150/",
-    "old_price": "299 ₽",
-    "price": "179 ₽",
-    "price_num": 179,
-    "discount": 40
   },
   {
     "id": 2179170,
@@ -348,16 +368,6 @@
     "price": "330 ₽",
     "price_num": 330,
     "discount": 40
-  },
-  {
-    "id": 4001890,
-    "title": "How to Fish",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/header.jpg",
-    "url": "https://store.steampowered.com/app/4001890/",
-    "old_price": "359 ₽",
-    "price": "222 ₽",
-    "price_num": 222,
-    "discount": 38
   },
   {
     "id": 1926210,
@@ -420,23 +430,13 @@
     "discount": 34
   },
   {
-    "id": 108600,
-    "title": "Project Zomboid",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg",
-    "url": "https://store.steampowered.com/app/108600/",
-    "old_price": "1050 ₽",
-    "price": "703 ₽",
-    "price_num": 703,
-    "discount": 33
-  },
-  {
-    "id": 739630,
-    "title": "Phasmophobia",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/header.jpg",
-    "url": "https://store.steampowered.com/app/739630/",
-    "old_price": "849 ₽",
-    "price": "594 ₽",
-    "price_num": 594,
+    "id": 2622380,
+    "title": "ELDEN RING NIGHTREIGN",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/header.jpg",
+    "url": "https://store.steampowered.com/app/2622380/",
+    "old_price": "2849 ₽",
+    "price": "1994 ₽",
+    "price_num": 1994,
     "discount": 30
   },
   {
@@ -447,6 +447,16 @@
     "old_price": "1499 ₽",
     "price": "1049 ₽",
     "price_num": 1049,
+    "discount": 30
+  },
+  {
+    "id": 739630,
+    "title": "Phasmophobia",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/header.jpg",
+    "url": "https://store.steampowered.com/app/739630/",
+    "old_price": "849 ₽",
+    "price": "594 ₽",
+    "price_num": 594,
     "discount": 30
   },
   {
@@ -490,16 +500,6 @@
     "discount": 30
   },
   {
-    "id": 2406770,
-    "title": "Bodycam",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/header.jpg",
-    "url": "https://store.steampowered.com/app/2406770/",
-    "old_price": "1200 ₽",
-    "price": "900 ₽",
-    "price_num": 900,
-    "discount": 25
-  },
-  {
     "id": 3932890,
     "title": "Escape from Tarkov",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/header.jpg",
@@ -507,6 +507,16 @@
     "old_price": "1800 ₽",
     "price": "1350 ₽",
     "price_num": 1350,
+    "discount": 25
+  },
+  {
+    "id": 2406770,
+    "title": "Bodycam",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/header.jpg",
+    "url": "https://store.steampowered.com/app/2406770/",
+    "old_price": "1200 ₽",
+    "price": "900 ₽",
+    "price_num": 900,
     "discount": 25
   },
   {
@@ -560,16 +570,6 @@
     "discount": 20
   },
   {
-    "id": 294100,
-    "title": "RimWorld",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/header.jpg",
-    "url": "https://store.steampowered.com/app/294100/",
-    "old_price": "1099 ₽",
-    "price": "879 ₽",
-    "price_num": 879,
-    "discount": 20
-  },
-  {
     "id": 1203620,
     "title": "Enshrouded",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/header.jpg",
@@ -580,13 +580,13 @@
     "discount": 20
   },
   {
-    "id": 3751260,
-    "title": "The Blood of Dawnwalker",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751260/header.jpg",
-    "url": "https://store.steampowered.com/app/3751260/",
-    "old_price": "4999 ₽",
-    "price": "3999 ₽",
-    "price_num": 3999,
+    "id": 294100,
+    "title": "RimWorld",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/header.jpg",
+    "url": "https://store.steampowered.com/app/294100/",
+    "old_price": "1099 ₽",
+    "price": "879 ₽",
+    "price_num": 879,
     "discount": 20
   },
   {
