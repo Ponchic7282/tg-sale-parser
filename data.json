@@ -10,6 +10,26 @@
     "discount": 90
   },
   {
+    "id": 1282100,
+    "title": "REMNANT II®",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg",
+    "url": "https://store.steampowered.com/app/1282100/",
+    "old_price": "2869 ₽",
+    "price": "286 ₽",
+    "price_num": 286,
+    "discount": 90
+  },
+  {
+    "id": 281990,
+    "title": "Stellaris",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg",
+    "url": "https://store.steampowered.com/app/281990/",
+    "old_price": "3049 ₽",
+    "price": "304 ₽",
+    "price_num": 304,
+    "discount": 90
+  },
+  {
     "id": 361420,
     "title": "ASTRONEER",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/header.jpg",
@@ -90,6 +110,36 @@
     "discount": 75
   },
   {
+    "id": 2186680,
+    "title": "Warhammer 40,000: Rogue Trader",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/header.jpg",
+    "url": "https://store.steampowered.com/app/2186680/",
+    "old_price": "1599 ₽",
+    "price": "399 ₽",
+    "price_num": 399,
+    "discount": 75
+  },
+  {
+    "id": 2399830,
+    "title": "ARK: Survival Ascended",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/header.jpg",
+    "url": "https://store.steampowered.com/app/2399830/",
+    "old_price": "4220 ₽",
+    "price": "1055 ₽",
+    "price_num": 1055,
+    "discount": 75
+  },
+  {
+    "id": 270880,
+    "title": "American Truck Simulator",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/header.jpg",
+    "url": "https://store.steampowered.com/app/270880/",
+    "old_price": "1269 ₽",
+    "price": "317 ₽",
+    "price_num": 317,
+    "discount": 75
+  },
+  {
     "id": 546560,
     "title": "Half-Life: Alyx",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg",
@@ -110,6 +160,26 @@
     "discount": 73
   },
   {
+    "id": 1304930,
+    "title": "The Outlast Trials",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/header.jpg",
+    "url": "https://store.steampowered.com/app/1304930/",
+    "old_price": "1300 ₽",
+    "price": "390 ₽",
+    "price_num": 390,
+    "discount": 70
+  },
+  {
+    "id": 1158310,
+    "title": "Crusader Kings III",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/header.jpg",
+    "url": "https://store.steampowered.com/app/1158310/",
+    "old_price": "3049 ₽",
+    "price": "914 ₽",
+    "price_num": 914,
+    "discount": 70
+  },
+  {
     "id": 1144200,
     "title": "Ready or Not",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/header.jpg",
@@ -120,13 +190,13 @@
     "discount": 60
   },
   {
-    "id": 594650,
-    "title": "Hunt: Showdown 1896",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/header.jpg",
-    "url": "https://store.steampowered.com/app/594650/",
-    "old_price": "1219 ₽",
-    "price": "487 ₽",
-    "price_num": 487,
+    "id": 261550,
+    "title": "Mount &amp; Blade II: Bannerlord",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg",
+    "url": "https://store.steampowered.com/app/261550/",
+    "old_price": "2799 ₽",
+    "price": "1119 ₽",
+    "price_num": 1119,
     "discount": 60
   },
   {
@@ -220,6 +290,16 @@
     "discount": 50
   },
   {
+    "id": 393380,
+    "title": "Squad",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/header.jpg",
+    "url": "https://store.steampowered.com/app/393380/",
+    "old_price": "1798 ₽",
+    "price": "899 ₽",
+    "price_num": 899,
+    "discount": 50
+  },
+  {
     "id": 1167630,
     "title": "Teardown",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/header.jpg",
@@ -237,16 +317,6 @@
     "old_price": "550 ₽",
     "price": "275 ₽",
     "price_num": 275,
-    "discount": 50
-  },
-  {
-    "id": 393380,
-    "title": "Squad",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/header.jpg",
-    "url": "https://store.steampowered.com/app/393380/",
-    "old_price": "1798 ₽",
-    "price": "899 ₽",
-    "price_num": 899,
     "discount": 50
   },
   {
@@ -320,16 +390,6 @@
     "discount": 48
   },
   {
-    "id": 251570,
-    "title": "7 Days to Die",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg",
-    "url": "https://store.steampowered.com/app/251570/",
-    "old_price": "1500 ₽",
-    "price": "825 ₽",
-    "price_num": 825,
-    "discount": 45
-  },
-  {
     "id": 1055540,
     "title": "A Short Hike",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/header.jpg",
@@ -370,6 +430,16 @@
     "discount": 40
   },
   {
+    "id": 4001890,
+    "title": "How to Fish",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/header.jpg",
+    "url": "https://store.steampowered.com/app/4001890/",
+    "old_price": "359 ₽",
+    "price": "222 ₽",
+    "price_num": 222,
+    "discount": 38
+  },
+  {
     "id": 1926210,
     "title": "EZ2ON REBOOT : R - PRESTIGE PASS",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1926210/header.jpg",
@@ -400,16 +470,6 @@
     "discount": 35
   },
   {
-    "id": 1874880,
-    "title": "Arma Reforger",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874880/header.jpg",
-    "url": "https://store.steampowered.com/app/1874880/",
-    "old_price": "2690 ₽",
-    "price": "1748 ₽",
-    "price_num": 1748,
-    "discount": 35
-  },
-  {
     "id": 2393760,
     "title": "Tall Trails",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393760/header.jpg",
@@ -430,23 +490,23 @@
     "discount": 34
   },
   {
-    "id": 2622380,
-    "title": "ELDEN RING NIGHTREIGN",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/header.jpg",
-    "url": "https://store.steampowered.com/app/2622380/",
-    "old_price": "2849 ₽",
-    "price": "1994 ₽",
-    "price_num": 1994,
-    "discount": 30
+    "id": 108600,
+    "title": "Project Zomboid",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg",
+    "url": "https://store.steampowered.com/app/108600/",
+    "old_price": "1050 ₽",
+    "price": "703 ₽",
+    "price_num": 703,
+    "discount": 33
   },
   {
-    "id": 2887580,
-    "title": "Active Matter",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2887580/header.jpg",
-    "url": "https://store.steampowered.com/app/2887580/",
-    "old_price": "1499 ₽",
-    "price": "1049 ₽",
-    "price_num": 1049,
+    "id": 1903340,
+    "title": "Clair Obscur: Expedition 33",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/header.jpg",
+    "url": "https://store.steampowered.com/app/1903340/",
+    "old_price": "3499 ₽",
+    "price": "2449 ₽",
+    "price_num": 2449,
     "discount": 30
   },
   {
@@ -570,16 +630,6 @@
     "discount": 20
   },
   {
-    "id": 1203620,
-    "title": "Enshrouded",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/header.jpg",
-    "url": "https://store.steampowered.com/app/1203620/",
-    "old_price": "1599 ₽",
-    "price": "1279 ₽",
-    "price_num": 1279,
-    "discount": 20
-  },
-  {
     "id": 294100,
     "title": "RimWorld",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/header.jpg",
@@ -587,6 +637,16 @@
     "old_price": "1099 ₽",
     "price": "879 ₽",
     "price_num": 879,
+    "discount": 20
+  },
+  {
+    "id": 1203620,
+    "title": "Enshrouded",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/header.jpg",
+    "url": "https://store.steampowered.com/app/1203620/",
+    "old_price": "1599 ₽",
+    "price": "1279 ₽",
+    "price_num": 1279,
     "discount": 20
   },
   {
