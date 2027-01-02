@@ -10,36 +10,6 @@
     "discount": 90
   },
   {
-    "id": 1282100,
-    "title": "REMNANT II®",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg",
-    "url": "https://store.steampowered.com/app/1282100/",
-    "old_price": "2869 ₽",
-    "price": "286 ₽",
-    "price_num": 286,
-    "discount": 90
-  },
-  {
-    "id": 281990,
-    "title": "Stellaris",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg",
-    "url": "https://store.steampowered.com/app/281990/",
-    "old_price": "3049 ₽",
-    "price": "304 ₽",
-    "price_num": 304,
-    "discount": 90
-  },
-  {
-    "id": 361420,
-    "title": "ASTRONEER",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/header.jpg",
-    "url": "https://store.steampowered.com/app/361420/",
-    "old_price": "1100 ₽",
-    "price": "110 ₽",
-    "price_num": 110,
-    "discount": 90
-  },
-  {
     "id": 1307580,
     "title": "TOEM: A Photo Adventure",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307580/header.jpg",
@@ -120,16 +90,6 @@
     "discount": 75
   },
   {
-    "id": 2399830,
-    "title": "ARK: Survival Ascended",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/header.jpg",
-    "url": "https://store.steampowered.com/app/2399830/",
-    "old_price": "4220 ₽",
-    "price": "1055 ₽",
-    "price_num": 1055,
-    "discount": 75
-  },
-  {
     "id": 270880,
     "title": "American Truck Simulator",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/header.jpg",
@@ -160,20 +120,10 @@
     "discount": 73
   },
   {
-    "id": 1304930,
-    "title": "The Outlast Trials",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/header.jpg",
-    "url": "https://store.steampowered.com/app/1304930/",
-    "old_price": "1300 ₽",
-    "price": "390 ₽",
-    "price_num": 390,
-    "discount": 70
-  },
-  {
-    "id": 1158310,
-    "title": "Crusader Kings III",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/header.jpg",
-    "url": "https://store.steampowered.com/app/1158310/",
+    "id": 394360,
+    "title": "Hearts of Iron IV",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/header.jpg",
+    "url": "https://store.steampowered.com/app/394360/",
     "old_price": "3049 ₽",
     "price": "914 ₽",
     "price_num": 914,
@@ -300,13 +250,13 @@
     "discount": 50
   },
   {
-    "id": 1167630,
-    "title": "Teardown",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/header.jpg",
-    "url": "https://store.steampowered.com/app/1167630/",
-    "old_price": "1399 ₽",
-    "price": "699 ₽",
-    "price_num": 699,
+    "id": 1172710,
+    "title": "Dune: Awakening",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/header.jpg",
+    "url": "https://store.steampowered.com/app/1172710/",
+    "old_price": "2990 ₽",
+    "price": "1495 ₽",
+    "price_num": 1495,
     "discount": 50
   },
   {
@@ -390,6 +340,16 @@
     "discount": 48
   },
   {
+    "id": 251570,
+    "title": "7 Days to Die",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg",
+    "url": "https://store.steampowered.com/app/251570/",
+    "old_price": "1500 ₽",
+    "price": "825 ₽",
+    "price_num": 825,
+    "discount": 45
+  },
+  {
     "id": 1055540,
     "title": "A Short Hike",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/header.jpg",
@@ -440,6 +400,16 @@
     "discount": 38
   },
   {
+    "id": 3527290,
+    "title": "PEAK",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/header.jpg",
+    "url": "https://store.steampowered.com/app/3527290/",
+    "old_price": "359 ₽",
+    "price": "222 ₽",
+    "price_num": 222,
+    "discount": 38
+  },
+  {
     "id": 1926210,
     "title": "EZ2ON REBOOT : R - PRESTIGE PASS",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1926210/header.jpg",
@@ -467,6 +437,26 @@
     "old_price": "1999 ₽",
     "price": "1299 ₽",
     "price_num": 1299,
+    "discount": 35
+  },
+  {
+    "id": 3241660,
+    "title": "R.E.P.O.",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/header.jpg",
+    "url": "https://store.steampowered.com/app/3241660/",
+    "old_price": "424 ₽",
+    "price": "275 ₽",
+    "price_num": 275,
+    "discount": 35
+  },
+  {
+    "id": 1874880,
+    "title": "Arma Reforger",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874880/header.jpg",
+    "url": "https://store.steampowered.com/app/1874880/",
+    "old_price": "2690 ₽",
+    "price": "1748 ₽",
+    "price_num": 1748,
     "discount": 35
   },
   {
@@ -507,6 +497,16 @@
     "old_price": "3499 ₽",
     "price": "2449 ₽",
     "price_num": 2449,
+    "discount": 30
+  },
+  {
+    "id": 2887580,
+    "title": "Active Matter",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2887580/header.jpg",
+    "url": "https://store.steampowered.com/app/2887580/",
+    "old_price": "1499 ₽",
+    "price": "1049 ₽",
+    "price_num": 1049,
     "discount": 30
   },
   {
@@ -630,6 +630,16 @@
     "discount": 20
   },
   {
+    "id": 1203620,
+    "title": "Enshrouded",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/header.jpg",
+    "url": "https://store.steampowered.com/app/1203620/",
+    "old_price": "1599 ₽",
+    "price": "1279 ₽",
+    "price_num": 1279,
+    "discount": 20
+  },
+  {
     "id": 294100,
     "title": "RimWorld",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/header.jpg",
@@ -640,13 +650,13 @@
     "discount": 20
   },
   {
-    "id": 1203620,
-    "title": "Enshrouded",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/header.jpg",
-    "url": "https://store.steampowered.com/app/1203620/",
-    "old_price": "1599 ₽",
-    "price": "1279 ₽",
-    "price_num": 1279,
+    "id": 284160,
+    "title": "BeamNG.drive",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/header.jpg",
+    "url": "https://store.steampowered.com/app/284160/",
+    "old_price": "880 ₽",
+    "price": "704 ₽",
+    "price_num": 704,
     "discount": 20
   },
   {
